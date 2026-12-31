@@ -519,7 +519,10 @@
       .shots-grid{grid-template-columns:1fr}
     }
 
-  </style>
+
+    .nav{flex-wrap:wrap}.nav-right{min-width:0}.lang-switcher{flex-wrap:wrap;max-width:100%}.lang-btn{flex-shrink:0}@media(max-width:640px){.nav-right{width:100%;margin-left:0}.lang-switcher{justify-content:flex-start}.site-header{position:relative}}
+    </style>
+<noscript><style>.lang-section{display:block !important}.lang-switcher{display:none!important}</style></noscript>
 </head>
 
 <body>
@@ -545,16 +548,22 @@
 
       <div class="nav-right">
         <div class="lang-switcher" id="langChips" aria-label="Choix de langue">
-        <button class="lang-btn active" type="button" data-lang="en" aria-label="English" title="English"><svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"/><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"/><rect y="6.923" width="60" height="2.307"/><rect y="11.538" width="60" height="2.307"/><rect y="16.153" width="60" height="2.307"/><rect y="20.769" width="60" height="2.307"/><rect y="25.384" width="60" height="2.307"/></g><rect width="24" height="16.154" fill="#3C3B6E"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"/><rect width="1" height="2" x="1" fill="#FFFFFF"/><rect width="1" height="2" x="2" fill="#EF4135"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="de" aria-label="Deutsch" title="Deutsch"><svg viewBox="0 0 5 3" xmlns="http://www.w3.org/2000/svg"><rect width="5" height="1" fill="#000000"/><rect width="5" height="1" y="1" fill="#DD0000"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="it" aria-label="Italiano" title="Italiano"><svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#009246"/><rect width="1" height="2" x="1" fill="#FFFFFF"/><rect width="1" height="2" x="2" fill="#CE2B37"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="pt" aria-label="Português" title="Português"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="10" height="24" fill="#166534"/><rect width="14" height="24" x="10" fill="#dc2626"/><circle cx="10" cy="12" r="4.2" fill="#f59e0b" opacity=".95"/><circle cx="10" cy="12" r="2.2" fill="#ffffff" opacity=".95"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="ptbr" aria-label="Português BR" title="Português BR"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#16a34a"/><path d="M12 4 L20 12 L12 20 L4 12 Z" fill="#f59e0b"/><circle cx="12" cy="12" r="4.2" fill="#1e3a8a"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="ko" aria-label="한국어" title="한국어"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"/><path d="M12 7.2a4.8 4.8 0 0 1 4.2 2.4c-1.2 1.4-2.7 2.1-4.2 2.1s-3-.7-4.2-2.1A4.8 4.8 0 0 1 12 7.2Z" fill="#dc2626"/><path d="M12 16.8a4.8 4.8 0 0 1-4.2-2.4c1.2-1.4 2.7-2.1 4.2-2.1s3 0.7 4.2 2.1A4.8 4.8 0 0 1 12 16.8Z" fill="#2563eb"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="ja" aria-label="日本語" title="日本語"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"/><circle cx="12" cy="12" r="5.2" fill="#dc2626"/></svg></button>
-            <button class="lang-btn" type="button" data-lang="id" aria-label="Indonesia" title="Indonesia"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="12" fill="#dc2626"/><rect width="24" height="12" y="12" fill="#ffffff"/></svg></button>
-        </div>
+            <button class="lang-btn active" type="button" data-lang="en" aria-label="English (US)" title="English (US)" aria-pressed="true"><svg viewbox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"></rect><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"></rect><rect y="6.923" width="60" height="2.307"></rect><rect y="11.538" width="60" height="2.307"></rect><rect y="16.153" width="60" height="2.307"></rect><rect y="20.769" width="60" height="2.307"></rect><rect y="25.384" width="60" height="2.307"></rect></g><rect width="24" height="16.154" fill="#3C3B6E"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français" aria-pressed="false"><svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"></rect><rect width="1" height="2" x="1" fill="#FFFFFF"></rect><rect width="1" height="2" x="2" fill="#EF4135"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="de" aria-label="Deutsch" title="Deutsch" aria-pressed="false"><svg viewbox="0 0 5 3" xmlns="http://www.w3.org/2000/svg"><rect width="5" height="1" fill="#000000"></rect><rect width="5" height="1" y="1" fill="#DD0000"></rect><rect width="5" height="1" y="2" fill="#FFCE00"></rect></svg></button>
+            <button class="lang-btn" data-lang="es" aria-label="Español" title="Español" type="button" aria-pressed="false">
+          <svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="3" height="2" fill="#AA151B"></rect>
+            <rect y="0.5" width="3" height="1" fill="#F1BF00"></rect>
+          </svg>
+        </button>
+            <button class="lang-btn" type="button" data-lang="it" aria-label="Italiano" title="Italiano" aria-pressed="false"><svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#009246"></rect><rect width="1" height="2" x="1" fill="#FFFFFF"></rect><rect width="1" height="2" x="2" fill="#CE2B37"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="pt-PT" aria-label="Português (Portugal)" title="Português (Portugal)" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="10" height="24" fill="#166534"></rect><rect width="14" height="24" x="10" fill="#dc2626"></rect><circle cx="10" cy="12" r="4.2" fill="#f59e0b" opacity=".95"></circle><circle cx="10" cy="12" r="2.2" fill="#ffffff" opacity=".95"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#16a34a"></rect><path d="M12 4 L20 12 L12 20 L4 12 Z" fill="#f59e0b"></path><circle cx="12" cy="12" r="4.2" fill="#1e3a8a"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="ko" aria-label="한국어" title="한국어" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"></rect><path d="M12 7.2a4.8 4.8 0 0 1 4.2 2.4c-1.2 1.4-2.7 2.1-4.2 2.1s-3-.7-4.2-2.1A4.8 4.8 0 0 1 12 7.2Z" fill="#dc2626"></path><path d="M12 16.8a4.8 4.8 0 0 1-4.2-2.4c1.2-1.4 2.7-2.1 4.2-2.1s3 0.7 4.2 2.1A4.8 4.8 0 0 1 12 16.8Z" fill="#2563eb"></path></svg></button>
+            <button class="lang-btn" type="button" data-lang="ja" aria-label="日本語" title="日本語" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"></rect><circle cx="12" cy="12" r="5.2" fill="#dc2626"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="id" aria-label="Bahasa Indonesia" title="Bahasa Indonesia" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="12" fill="#dc2626"></rect><rect width="24" height="12" y="12" fill="#ffffff"></rect></svg></button>
+          </div>
       </div>
     </div>
   </header>
@@ -571,7 +580,8 @@
 
             <div>
               <h1 class="hero-title">VUniverse</h1>
-              <div class="hero-lang lang-section active" data-lang="en"><p class="hero-desc">A decision-driven universe where every choice can change your resources, your progression, and the world around you.</p></div><div class="hero-lang lang-section" data-lang="fr"><p class="hero-desc">Un univers à choix où chaque décision peut changer tes ressources, ta progression et le monde autour de toi.</p></div><div class="hero-lang lang-section" data-lang="de"><p class="hero-desc">Ein entscheidungsbasiertes Universum, in dem jede Wahl deine Ressourcen, deinen Fortschritt und die Welt verändert.</p></div><div class="hero-lang lang-section" data-lang="it"><p class="hero-desc">Un universo guidato dalle decisioni, dove ogni scelta può cambiare risorse, progressione e mondo di gioco.</p></div><div class="hero-lang lang-section" data-lang="pt"><p class="hero-desc">Um universo guiado por decisões, onde cada escolha pode mudar recursos, progresso e o mundo à sua volta.</p></div><div class="hero-lang lang-section" data-lang="ptbr"><p class="hero-desc">Um universo guiado por decisões, onde cada escolha pode mudar recursos, progresso e o mundo ao seu redor.</p></div><div class="hero-lang lang-section" data-lang="ko"><p class="hero-desc">모든 선택이 자원, 진행도, 그리고 세계에 영향을 주는 선택 중심의 유니버스입니다.</p></div><div class="hero-lang lang-section" data-lang="ja"><p class="hero-desc">すべての選択が資源、進行、そして世界に影響する選択主導型ユニバースです。</p></div><div class="hero-lang lang-section" data-lang="id"><p class="hero-desc">Semesta berbasis pilihan, di mana setiap keputusan dapat mengubah sumber daya, progres, dan dunia di sekitarmu.</p></div>
+              <div class="hero-lang lang-section active" data-lang="en"><p class="hero-desc">A decision-driven universe where every choice can change your resources, your progression, and the world around you.</p></div><div class="hero-lang lang-section" data-lang="fr"><p class="hero-desc">Un univers à choix où chaque décision peut changer tes ressources, ta progression et le monde autour de toi.</p></div><div class="hero-lang lang-section" data-lang="de"><p class="hero-desc">Ein entscheidungsbasiertes Universum, in dem jede Wahl deine Ressourcen, deinen Fortschritt und die Welt verändert.</p></div><div class="hero-lang lang-section" data-lang="it"><p class="hero-desc">Un universo guidato dalle decisioni, dove ogni scelta può cambiare risorse, progressione e mondo di gioco.</p></div><div class="hero-lang lang-section" data-lang="pt-PT"><p class="hero-desc">Um universo guiado por decisões, onde cada escolha pode mudar recursos, progresso e o mundo à sua volta.</p></div><div class="hero-lang lang-section" data-lang="pt-BR"><p class="hero-desc">Um universo guiado por decisões, onde cada escolha pode mudar recursos, progresso e o mundo ao seu redor.</p></div><div class="hero-lang lang-section" data-lang="ko"><p class="hero-desc">모든 선택이 자원, 진행도, 그리고 세계에 영향을 주는 선택 중심의 유니버스입니다.</p></div><div class="hero-lang lang-section" data-lang="ja"><p class="hero-desc">すべての選択が資源、進行、そして世界に影響する選択主導型ユニバースです。</p></div><div class="hero-lang lang-section" data-lang="id"><p class="hero-desc">Semesta berbasis pilihan, di mana setiap keputusan dapat mengubah sumber daya, progres, dan dunia di sekitarmu.</p></div>
+              <div class="hero-lang lang-section" data-lang="es" lang="es"><p class="hero-desc">Un universo de decisiones donde cada elección puede cambiar tus recursos, tu progreso y el mundo que te rodea.</p></div>
             </div>
           </div>
 
@@ -581,7 +591,7 @@
             </div>
 
             <div class="shots-grid">
-              
+
               <article class="shot-card">
                 <div class="shot-frame">
                   <img src="assets/screenshots/vuniverse_01.webp" alt="VUniverse screenshot 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -628,7 +638,7 @@
     </section>
 
     <div class="container">
-      <section class="policy-shell">
+      <section class="policy-shell" id="privacy">
 
 <!-- ===================== EN ===================== -->
     <section class="lang-section active" id="lang-en" data-lang="en">
@@ -887,7 +897,7 @@
     </section>
 
     <!-- ===================== PT ===================== -->
-    <section class="lang-section" id="lang-pt" data-lang="pt">
+    <section class="lang-section" id="lang-pt" data-lang="pt-PT">
       <header>
         <h1>VUniverse — Privacidade (Resumo)</h1>
         <p class="subtitle">Última atualização: <span class="date-pt"></span> — Contacto: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
@@ -944,7 +954,7 @@
     </section>
 
     <!-- ===================== PT-BR ===================== -->
-    <section class="lang-section" id="lang-ptbr" data-lang="ptbr">
+    <section class="lang-section" id="lang-ptbr" data-lang="pt-BR">
       <header>
         <h1>VUniverse — Privacidade (Resumo)</h1>
         <p class="subtitle">Última atualização: <span class="date-ptbr"></span> — Contato: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
@@ -1169,86 +1179,31 @@
 
     <hr>
 
+    <section class="lang-section" id="lang-es" data-lang="es" lang="es"><header><h1>VUniverse — Política de privacidad (resumen)</h1><p class="subtitle">Última actualización: <span class="date-es">2026-12-31</span> — Editor: <strong>VBoldStudio</strong></p></header><section class="card"><p>Esta página explica brevemente cómo VUniverse trata ciertos datos para mostrar anuncios mediante Google AdMob y socios, y para gestionar el perfil de juego (progreso, contenido desbloqueado, moneda y objetos virtuales). Importante: el consentimiento para anuncios personalizados se gestiona únicamente en la aplicación (Ajustes).</p></section><div class="grid"><section><h2>1) Datos tratados (resumen)</h2><ul><li>Publicidad: ID publicitario del dispositivo (GAID/IDFA cuando esté disponible), entrega y medición de anuncios (impresiones, clics) y señales antifraude.</li><li>Datos técnicos: dispositivo y sistema operativo, idioma, versión de la aplicación y eventos técnicos (fallos y errores) para mejorar la estabilidad.</li><li>Perfil de juego: un identificador técnico del perfil (a menudo creado automáticamente), progreso, contenido desbloqueado, preferencias (p. ej., idioma) y saldos (si procede).</li><li>Compras: datos necesarios para validar las compras integradas (p. ej., «Sin anuncios», paquetes o desbloqueos) a través de la tienda (Google/Apple).</li><li>Consentimiento publicitario: tu elección de permitir o denegar, almacenada en la aplicación.</li></ul><h2>2) Finalidades</h2><ul><li>Mostrar anuncios y medir su rendimiento.</li><li>Prevenir el fraude y garantizar la seguridad.</li><li>Personalizar la publicidad si se ha autorizado.</li><li>Gestionar el juego (perfil, progreso, compras, desbloqueos).</li></ul><h2>3) Socios</h2><p>Para los anuncios, la aplicación utiliza Google AdMob y puede recurrir a socios técnicos (por ejemplo, Unity Ads). Estos aplican sus propias políticas de privacidad:</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Política de privacidad</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Política de privacidad</a></li></ul></section><section><h2>4) Tu elección</h2><p>Puedes permitir o denegar anuncios personalizados en la aplicación: Ajustes &gt; Anuncios. Si los rechazas, pueden seguir apareciendo anuncios no personalizados.</p><h2>5) Progreso y almacenamiento</h2><p>El juego puede almacenar información localmente (preferencias, estado de sesión) y/o en línea para proteger el perfil y los desbloqueos (progreso, objetos, monedas, etc.). Esto ayuda a evitar la pérdida de datos y protege las compras.</p><h2>6) Compras «Sin anuncios»</h2><p>La compra «Sin anuncios» desactiva los anuncios intersticiales. Los anuncios con recompensa (si se ofrecen) pueden seguir disponibles porque se activan voluntariamente para obtener una recompensa.</p><h2>7) Contacto</h2><p>Para cualquier solicitud (acceso, supresión, oposición, etc.): <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p></section></div></section>
+
     <footer class="footer">
       <div>© <span id="year">—</span> <strong>Vboldstudio</strong></div>
-      <div>Contact: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></div>
+      <div><span id="footerContact">Contact: </span><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></div>
     </footer>
     </div>
   </main>
 
   <script>
-    (function(){
-      "use strict";
-
-      // ======= CONFIG =======
-      const DEFAULT_LANG = "en";
-      const STORAGE_KEY  = "vuniverse_privacy_lang";
-
-      function pad(n){ return String(n).padStart(2,'0'); }
-
-      // Dates
-      const now = new Date();
-      const fr = `${pad(now.getDate())}/${pad(now.getMonth()+1)}/${now.getFullYear()}`;
-      const iso = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
-
-      const dateAny = document.getElementById("dateAny");
-      if (dateAny) dateAny.textContent = iso;
-      document.getElementById("year").textContent = String(now.getFullYear());
-
-      const dateMap = [
-        ["date-en", iso],
-        ["date-fr", fr],
-        ["date-de", iso],
-        ["date-it", iso],
-        ["date-pt", iso],
-        ["date-ptbr", iso],
-        ["date-ko", iso],
-        ["date-ja", iso],
-        ["date-id", iso],
-      ];
-      dateMap.forEach(([cls,val])=>{
-        document.querySelectorAll("." + cls).forEach(el=> el.textContent = val);
-      });
-
-      function safeGet(k){ try { return localStorage.getItem(k); } catch(_) { return null; } }
-      function safeSet(k,v){ try { localStorage.setItem(k, v); } catch(_) {} }
-
-      const chips = Array.from(document.querySelectorAll("#langChips [data-lang]"));
-      const sections = Array.from(document.querySelectorAll(".lang-section"));
-
-      function setLang(lang){
-        if(!sections.some(s=>s.dataset.lang===lang)) lang = DEFAULT_LANG;
-
-        sections.forEach(s=> s.classList.toggle("active", s.dataset.lang === lang));
-        chips.forEach(btn=>{
-          const on = btn.dataset.lang === lang;
-          btn.setAttribute("aria-pressed", on ? "true" : "false");
-        });
-
-        document.documentElement.setAttribute("lang", lang === "ptbr" ? "pt-BR" : lang);
-        safeSet(STORAGE_KEY, lang);
-      }
-
-      chips.forEach(btn=>{
-        btn.addEventListener("click", ()=> setLang(btn.dataset.lang));
-      });
-
-      // Init
-      let init = safeGet(STORAGE_KEY);
-      if(!init){
-        const nav = (navigator.language || navigator.userLanguage || "").toLowerCase();
-        if(nav.startsWith("fr")) init = "fr";
-        else if(nav.startsWith("de")) init = "de";
-        else if(nav.startsWith("it")) init = "it";
-        else if(nav === "pt-br" || nav.startsWith("pt-br")) init = "ptbr";
-        else if(nav.startsWith("pt")) init = "pt";
-        else if(nav.startsWith("ko")) init = "ko";
-        else if(nav.startsWith("ja")) init = "ja";
-        else if(nav.startsWith("id")) init = "id";
-        else init = DEFAULT_LANG;
-      }
-      setLang(init);
-    })();
-  </script>
+(()=>{"use strict";
+const meta={"en":["Privacy policy","Language","VBoldStudio home","Page visuals","Contact","Last updated","Publisher","Open"],"fr":["Politique de confidentialité","Choix de langue","Accueil VBoldStudio","Visuels de la page","Contact","Dernière mise à jour","Éditeur","Ouvrir"],"de":["Datenschutzerklärung","Sprache","VBoldStudio Startseite","Spielbilder","Kontakt","Letzte Aktualisierung","Herausgeber","Öffnen"],"es":["Política de privacidad","Idioma","Inicio de VBoldStudio","Imágenes del juego","Contacto","Última actualización","Editor","Abrir"],"it":["Informativa sulla privacy","Lingua","Pagina iniziale VBoldStudio","Immagini di gioco","Contatto","Ultimo aggiornamento","Editore","Apri"],"pt-PT":["Política de privacidade","Idioma","Página inicial da VBoldStudio","Imagens do jogo","Contacto","Última atualização","Editor","Abrir"],"pt-BR":["Política de privacidade","Idioma","Página inicial da VBoldStudio","Imagens do jogo","Contato","Última atualização","Editora","Abrir"],"ko":["개인정보 처리방침","언어","VBoldStudio 홈페이지","게임 이미지","문의","최종 업데이트","게시자","열기"],"ja":["プライバシーポリシー","言語","VBoldStudio ホーム","ゲーム画像","お問い合わせ","最終更新日","パブリッシャー","開く"],"id":["Kebijakan privasi","Bahasa","Beranda VBoldStudio","Tampilan game","Kontak","Pembaruan terakhir","Penerbit","Buka"]};
+const legacy="vuniverse_privacy_lang";
+const normalize=(v)=>{if(!v)return null;const t=String(v).toLowerCase().replace(/_/g,'-');if(t==='ptbr'||t.startsWith('pt-br'))return 'pt-BR';if(t.startsWith('pt'))return 'pt-PT';const s=t.split('-')[0];return Object.prototype.hasOwnProperty.call(meta,s)?s:null;};
+const get=k=>{try{return localStorage.getItem(k)}catch(_){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(_){}};
+const chips=[...document.querySelectorAll('#langChips button[data-lang]')];
+const sections=[...document.querySelectorAll('.lang-section')];
+function anchorLang(){const id=location.hash.slice(1);return normalize(document.getElementById(id)?.closest('.lang-section')?.dataset.lang)}
+function setLang(lang,remember=false){lang=normalize(lang)||'en';const m=meta[lang];document.documentElement.lang=lang;sections.forEach(s=>s.classList.toggle('active',s.dataset.lang===lang));chips.forEach(b=>{const on=b.dataset.lang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});document.getElementById('langChips').setAttribute('aria-label',m[1]);document.querySelectorAll('.nav-left a').forEach(a=>a.setAttribute('aria-label',m[2]));document.querySelectorAll('.shots-title').forEach(e=>e.textContent=m[3]);const contact=document.getElementById('footerContact');if(contact)contact.textContent=m[4]+': ';document.title='VUniverse — '+m[0];if(remember){put('vboldstudio_lang',lang);put(legacy,lang)}}
+const initial=anchorLang()||normalize(new URLSearchParams(location.search).get('lang'))||normalize(get('vboldstudio_lang'))||normalize(get(legacy))||normalize(navigator.language)||'en';setLang(initial);
+chips.forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang,true);if(location.hash){const target=document.querySelector('section.lang-section.active[id]');if(target){history.replaceState(null,'',location.pathname+location.search+'#'+target.id);target.scrollIntoView({block:'start'})}}}));
+window.addEventListener('hashchange',()=>{const v=anchorLang();if(v)setLang(v)});
+const date='2026-12-31';document.querySelectorAll('[class^=date-]').forEach(e=>e.textContent=e.classList.contains('date-fr')?'31/12/2026':date);const year=document.getElementById('year');if(year)year.textContent=String(new Date().getFullYear());
+})();
+</script>
 </body>
               </html>

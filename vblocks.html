@@ -519,7 +519,10 @@
       .shots-grid{grid-template-columns:1fr}
     }
 
-  </style>
+
+    .nav{flex-wrap:wrap}.nav-right{min-width:0}.lang-switcher{flex-wrap:wrap;max-width:100%}.lang-btn{flex-shrink:0}@media(max-width:640px){.nav-right{width:100%;margin-left:0}.lang-switcher{justify-content:flex-start}.site-header{position:relative}}
+    </style>
+<noscript><style>.lang-section{display:block !important}.lang-switcher{display:none!important}</style></noscript>
 </head>
 <body>
 
@@ -544,9 +547,22 @@
 
       <div class="nav-right">
         <div class="lang-switcher" id="langChips" aria-label="Choix de langue">
-        <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"/><rect width="1" height="2" x="1" fill="#FFFFFF"/><rect width="1" height="2" x="2" fill="#EF4135"/></svg></button>
-            <button class="lang-btn active" type="button" data-lang="en" aria-label="English" title="English"><svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"/><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"/><rect y="6.923" width="60" height="2.307"/><rect y="11.538" width="60" height="2.307"/><rect y="16.153" width="60" height="2.307"/><rect y="20.769" width="60" height="2.307"/><rect y="25.384" width="60" height="2.307"/></g><rect width="24" height="16.154" fill="#3C3B6E"/></svg></button>
-        </div>
+            <button class="lang-btn active" type="button" data-lang="en" aria-label="English (US)" title="English (US)" aria-pressed="true"><svg viewbox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"></rect><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"></rect><rect y="6.923" width="60" height="2.307"></rect><rect y="11.538" width="60" height="2.307"></rect><rect y="16.153" width="60" height="2.307"></rect><rect y="20.769" width="60" height="2.307"></rect><rect y="25.384" width="60" height="2.307"></rect></g><rect width="24" height="16.154" fill="#3C3B6E"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français" aria-pressed="false"><svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"></rect><rect width="1" height="2" x="1" fill="#FFFFFF"></rect><rect width="1" height="2" x="2" fill="#EF4135"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="de" aria-label="Deutsch" title="Deutsch" aria-pressed="false"><svg viewbox="0 0 5 3" xmlns="http://www.w3.org/2000/svg"><rect width="5" height="1" fill="#000000"></rect><rect width="5" height="1" y="1" fill="#DD0000"></rect><rect width="5" height="1" y="2" fill="#FFCE00"></rect></svg></button>
+            <button class="lang-btn" data-lang="es" aria-label="Español" title="Español" type="button" aria-pressed="false">
+          <svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="3" height="2" fill="#AA151B"></rect>
+            <rect y="0.5" width="3" height="1" fill="#F1BF00"></rect>
+          </svg>
+        </button>
+            <button class="lang-btn" type="button" data-lang="it" aria-label="Italiano" title="Italiano" aria-pressed="false"><svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#009246"></rect><rect width="1" height="2" x="1" fill="#FFFFFF"></rect><rect width="1" height="2" x="2" fill="#CE2B37"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="pt-PT" aria-label="Português (Portugal)" title="Português (Portugal)" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="10" height="24" fill="#166534"></rect><rect width="14" height="24" x="10" fill="#dc2626"></rect><circle cx="10" cy="12" r="4.2" fill="#f59e0b" opacity=".95"></circle><circle cx="10" cy="12" r="2.2" fill="#ffffff" opacity=".95"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#16a34a"></rect><path d="M12 4 L20 12 L12 20 L4 12 Z" fill="#f59e0b"></path><circle cx="12" cy="12" r="4.2" fill="#1e3a8a"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="ko" aria-label="한국어" title="한국어" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"></rect><path d="M12 7.2a4.8 4.8 0 0 1 4.2 2.4c-1.2 1.4-2.7 2.1-4.2 2.1s-3-.7-4.2-2.1A4.8 4.8 0 0 1 12 7.2Z" fill="#dc2626"></path><path d="M12 16.8a4.8 4.8 0 0 1-4.2-2.4c1.2-1.4 2.7-2.1 4.2-2.1s3 0.7 4.2 2.1A4.8 4.8 0 0 1 12 16.8Z" fill="#2563eb"></path></svg></button>
+            <button class="lang-btn" type="button" data-lang="ja" aria-label="日本語" title="日本語" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"></rect><circle cx="12" cy="12" r="5.2" fill="#dc2626"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="id" aria-label="Bahasa Indonesia" title="Bahasa Indonesia" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="12" fill="#dc2626"></rect><rect width="24" height="12" y="12" fill="#ffffff"></rect></svg></button>
+          </div>
       </div>
     </div>
   </header>
@@ -564,6 +580,14 @@
             <div>
               <h1 class="hero-title">VBlocks</h1>
               <div class="hero-lang lang-section" data-lang="fr"><p class="hero-desc">Un jeu de puzzle rapide et accessible, pensé pour des sessions courtes, lisibles et immédiatement rejouables.</p></div><div class="hero-lang lang-section active" data-lang="en"><p class="hero-desc">A fast and accessible puzzle game designed for short sessions, clear gameplay, and instant replay value.</p></div>
+              <div class="hero-lang lang-section" data-lang="de" lang="de"><p class="hero-desc">Ein schnelles, zugängliches Puzzlespiel für kurze Runden, klares Gameplay und sofortigen Wiederspielspaß.</p></div>
+              <div class="hero-lang lang-section" data-lang="es" lang="es"><p class="hero-desc">Un juego de puzles rápido y accesible, pensado para sesiones cortas, una jugabilidad clara y ganas de volver a jugar.</p></div>
+              <div class="hero-lang lang-section" data-lang="it" lang="it"><p class="hero-desc">Un puzzle rapido e accessibile, pensato per sessioni brevi, gioco immediato e voglia di rigiocare.</p></div>
+              <div class="hero-lang lang-section" data-lang="pt-PT" lang="pt-PT"><p class="hero-desc">Um jogo de puzzles rápido e acessível, concebido para sessões curtas, jogabilidade clara e vontade de repetir.</p></div>
+              <div class="hero-lang lang-section" data-lang="pt-BR" lang="pt-BR"><p class="hero-desc">Um jogo de quebra-cabeças rápido e acessível, feito para sessões curtas, jogabilidade clara e vontade de jogar de novo.</p></div>
+              <div class="hero-lang lang-section" data-lang="ko" lang="ko"><p class="hero-desc">짧은 세션, 명확한 플레이 방식과 즉시 다시 즐길 수 있는 재미를 갖춘 빠르고 쉬운 퍼즐 게임입니다.</p></div>
+              <div class="hero-lang lang-section" data-lang="ja" lang="ja"><p class="hero-desc">短時間のプレイ、分かりやすいゲーム性と気軽な再挑戦を楽しめる、素早く遊べるパズルゲームです。</p></div>
+              <div class="hero-lang lang-section" data-lang="id" lang="id"><p class="hero-desc">Game teka-teki yang cepat dan mudah dimainkan, dirancang untuk sesi singkat, permainan yang jelas, dan kesempatan untuk langsung bermain lagi.</p></div>
             </div>
           </div>
 
@@ -573,7 +597,7 @@
             </div>
 
             <div class="shots-grid">
-              
+
               <article class="shot-card">
                 <div class="shot-frame">
                   <img src="assets/screenshots/vblocks_01.webp" alt="VBlocks screenshot 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -620,14 +644,9 @@
     </section>
 
     <div class="container">
-      <section class="policy-shell">
+      <section class="policy-shell" id="privacy">
         <div class="langbar">
-          <div class="chips" id="langChips">
-            
-            <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"/><rect width="1" height="2" x="1" fill="#FFFFFF"/><rect width="1" height="2" x="2" fill="#EF4135"/></svg></button>
-            <button class="lang-btn active" type="button" data-lang="en" aria-label="English" title="English"><svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"/><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"/><rect y="6.923" width="60" height="2.307"/><rect y="11.538" width="60" height="2.307"/><rect y="16.153" width="60" height="2.307"/><rect y="20.769" width="60" height="2.307"/><rect y="25.384" width="60" height="2.307"/></g><rect width="24" height="16.154" fill="#3C3B6E"/></svg></button>
-          
-          </div>
+
 
           <div class="pill">
             <span>Publisher:</span> <b>Vboldstudio</b>
@@ -645,7 +664,7 @@
             <p>Cette page décrit de manière simple comment <strong>VBlocks</strong> traite certaines données liées à l’affichage de publicités via <strong>Google AdMob</strong> et ses partenaires techniques. <br><strong>Important :</strong> l’acceptation ou le refus de la personnalisation publicitaire se règle <strong>uniquement dans l’application</strong> dans les paramètres.</p>
           </section>
 
-          <div class="split">
+          <div class="grid">
             <section>
               <h2>1) Données traitées</h2>
               <ul>
@@ -698,7 +717,7 @@
             <p>This page briefly explains how <strong>VBlocks</strong> handles certain data to display ads through <strong>Google AdMob</strong> and technical partners. <br><strong>Important:</strong> consent for personalized ads is managed <strong>only inside the app</strong> in settings.</p>
           </section>
 
-          <div class="split">
+          <div class="grid">
             <section>
               <h2>1) Data processed</h2>
               <ul>
@@ -742,55 +761,45 @@
 
         <hr>
 
-        <footer class="footer">
+        <section class="lang-section" id="lang-de" data-lang="de" lang="de"><header><h1>VBlocks — Datenschutzerklärung</h1><p class="subtitle">Letzte Aktualisierung: <span class="date-de">2026-12-31</span> — Herausgeber: <strong>VBoldStudio</strong></p></header><section class="card"><p>Diese Seite erklärt kurz, wie VBlocks bestimmte Daten verarbeitet, um Werbung über Google AdMob und technische Partner anzuzeigen. Wichtig: Die Einwilligung in personalisierte Werbung wird ausschließlich in den App-Einstellungen verwaltet.</p></section><div class="grid"><section><h2>1) Verarbeitete Daten</h2><ul><li>Werbe-ID des Geräts, sofern verfügbar.</li><li>Grundlegende technische Daten wie Gerätemodell, Sprache und App-Version.</li><li>Informationen zur Werbeauslieferung und -messung.</li><li>Deine in der App gespeicherte Zustimmung oder Ablehnung.</li></ul><h2>2) Zwecke</h2><ul><li>Werbung anzeigen und Leistung messen.</li><li>Betrug verhindern und die Sicherheit verbessern.</li><li>Werbung nur mit deiner Einwilligung personalisieren.</li></ul><h2>3) Partner</h2><p>Für Werbung verwendet VBlocks Google AdMob und technische Partner wie Unity Ads.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Datenschutzerklärung</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Datenschutzerklärung</a></li></ul></section><section><h2>4) Deine Wahl</h2><p>Du kannst personalisierte Werbung in der App unter Einstellungen &gt; Werbung erlauben oder ablehnen. Bei Ablehnung können weiterhin nicht personalisierte Anzeigen erscheinen.</p><h2>5) Aufbewahrung und Sicherheit</h2><p>Daten werden nur so lange aufbewahrt, wie es für die angegebenen Zwecke und gesetzliche Verpflichtungen erforderlich ist. Zum Schutz werden angemessene Maßnahmen eingesetzt.</p><h2>6) Kontakt und Rechte</h2><p>Für Anfragen auf Zugang, Löschung oder Widerspruch: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) Aktualisierungen</h2><p>Diese Seite kann sich ändern. Bei wesentlichen Änderungen wird das angegebene Datum aktualisiert.</p></section></div></section>
+
+    <section class="lang-section" id="lang-es" data-lang="es" lang="es"><header><h1>VBlocks — Política de privacidad</h1><p class="subtitle">Última actualización: <span class="date-es">2026-12-31</span> — Editor: <strong>VBoldStudio</strong></p></header><section class="card"><p>Esta página explica brevemente cómo VBlocks trata ciertos datos para mostrar anuncios mediante Google AdMob y socios técnicos. Importante: el consentimiento para anuncios personalizados se gestiona únicamente dentro de la aplicación, en los ajustes.</p></section><div class="grid"><section><h2>1) Datos tratados</h2><ul><li>ID publicitario del dispositivo, cuando esté disponible.</li><li>Datos técnicos básicos como el modelo del dispositivo, el idioma y la versión de la aplicación.</li><li>Información sobre la entrega y medición de anuncios.</li><li>Tu elección de permitir o denegar, almacenada en la aplicación.</li></ul><h2>2) Finalidades</h2><ul><li>Mostrar anuncios y medir su rendimiento.</li><li>Prevenir el fraude y mejorar la seguridad.</li><li>Personalizar los anuncios solo cuando lo hayas permitido.</li></ul><h2>3) Socios</h2><p>Para los anuncios, VBlocks utiliza Google AdMob y socios técnicos como Unity Ads.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Política de privacidad</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Política de privacidad</a></li></ul></section><section><h2>4) Tu elección</h2><p>Puedes permitir o denegar los anuncios personalizados dentro de la aplicación, en Ajustes &gt; Anuncios. Si los rechazas, pueden seguir apareciendo anuncios no personalizados.</p><h2>5) Conservación y seguridad</h2><p>Los datos se conservan solo durante el tiempo necesario para los fines descritos y según las obligaciones legales aplicables. Se aplican medidas razonables para protegerlos.</p><h2>6) Contacto y derechos</h2><p>Para cualquier solicitud de acceso, supresión u oposición: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) Actualizaciones</h2><p>Esta página puede cambiar. Se actualizará la fecha indicada si se produce un cambio importante.</p></section></div></section>
+
+    <section class="lang-section" id="lang-it" data-lang="it" lang="it"><header><h1>VBlocks — Informativa sulla privacy</h1><p class="subtitle">Ultimo aggiornamento: <span class="date-it">2026-12-31</span> — Editore: <strong>VBoldStudio</strong></p></header><section class="card"><p>Questa pagina spiega in breve come VBlocks tratta alcuni dati per mostrare annunci tramite Google AdMob e partner tecnici. Importante: il consenso agli annunci personalizzati si gestisce soltanto nelle impostazioni dell’app.</p></section><div class="grid"><section><h2>1) Dati trattati</h2><ul><li>ID pubblicitario del dispositivo, se disponibile.</li><li>Dati tecnici di base come modello del dispositivo, lingua e versione dell’app.</li><li>Informazioni sulla pubblicazione e misurazione degli annunci.</li><li>La tua scelta di autorizzare o rifiutare, salvata nell’app.</li></ul><h2>2) Finalità</h2><ul><li>Mostrare annunci e misurarne le prestazioni.</li><li>Prevenire le frodi e migliorare la sicurezza.</li><li>Personalizzare gli annunci solo quando lo hai autorizzato.</li></ul><h2>3) Partner</h2><p>Per gli annunci, VBlocks usa Google AdMob e partner tecnici come Unity Ads.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Informativa sulla privacy</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Informativa sulla privacy</a></li></ul></section><section><h2>4) La tua scelta</h2><p>Puoi autorizzare o rifiutare gli annunci personalizzati nell’app tramite Impostazioni &gt; Annunci. In caso di rifiuto possono comunque essere mostrati annunci non personalizzati.</p><h2>5) Conservazione e sicurezza</h2><p>I dati sono conservati solo per il tempo necessario alle finalità indicate e secondo gli obblighi di legge applicabili. Si adottano misure ragionevoli per proteggerli.</p><h2>6) Contatto e diritti</h2><p>Per qualsiasi richiesta di accesso, cancellazione od opposizione: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) Aggiornamenti</h2><p>La pagina può cambiare. La data indicata sarà aggiornata in caso di modifica sostanziale.</p></section></div></section>
+
+    <section class="lang-section" id="lang-pt-PT" data-lang="pt-PT" lang="pt-PT"><header><h1>VBlocks — Política de privacidade</h1><p class="subtitle">Última atualização: <span class="date-pt-PT">2026-12-31</span> — Editor: <strong>VBoldStudio</strong></p></header><section class="card"><p>Esta página explica brevemente como o VBlocks trata certos dados para apresentar anúncios através do Google AdMob e parceiros técnicos. Importante: o consentimento para anúncios personalizados é gerido apenas na aplicação, nas definições.</p></section><div class="grid"><section><h2>1) Dados tratados</h2><ul><li>ID publicitário do dispositivo, quando disponível.</li><li>Dados técnicos básicos, como modelo do dispositivo, idioma e versão da aplicação.</li><li>Informações sobre apresentação e medição de anúncios.</li><li>A tua opção de permitir ou recusar, guardada na aplicação.</li></ul><h2>2) Finalidades</h2><ul><li>Apresentar anúncios e medir o desempenho.</li><li>Prevenir fraudes e melhorar a segurança.</li><li>Personalizar anúncios apenas quando o autorizares.</li></ul><h2>3) Parceiros</h2><p>Para anúncios, o VBlocks utiliza o Google AdMob e parceiros técnicos como o Unity Ads.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Política de privacidade</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Política de privacidade</a></li></ul></section><section><h2>4) A tua escolha</h2><p>Podes permitir ou recusar anúncios personalizados na aplicação em Definições &gt; Anúncios. Se recusares, podem continuar a ser apresentados anúncios não personalizados.</p><h2>5) Conservação e segurança</h2><p>Os dados são conservados apenas durante o tempo necessário para as finalidades indicadas e de acordo com as obrigações legais aplicáveis. São aplicadas medidas razoáveis para os proteger.</p><h2>6) Contacto e direitos</h2><p>Para pedidos de acesso, apagamento ou oposição: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) Atualizações</h2><p>Esta página pode mudar. A data indicada será atualizada em caso de alteração substancial.</p></section></div></section>
+
+    <section class="lang-section" id="lang-pt-BR" data-lang="pt-BR" lang="pt-BR"><header><h1>VBlocks — Política de privacidade</h1><p class="subtitle">Última atualização: <span class="date-pt-BR">2026-12-31</span> — Editora: <strong>VBoldStudio</strong></p></header><section class="card"><p>Esta página explica brevemente como o VBlocks trata certos dados para exibir anúncios pelo Google AdMob e parceiros técnicos. Importante: o consentimento para anúncios personalizados é gerenciado apenas nas configurações do aplicativo.</p></section><div class="grid"><section><h2>1) Dados tratados</h2><ul><li>ID de publicidade do dispositivo, quando disponível.</li><li>Dados técnicos básicos, como modelo do dispositivo, idioma e versão do aplicativo.</li><li>Informações de entrega e medição de anúncios.</li><li>Sua escolha de permitir ou recusar, salva no aplicativo.</li></ul><h2>2) Finalidades</h2><ul><li>Exibir anúncios e medir o desempenho.</li><li>Prevenir fraudes e melhorar a segurança.</li><li>Personalizar anúncios somente quando você permitir.</li></ul><h2>3) Parceiros</h2><p>Para anúncios, o VBlocks usa Google AdMob e parceiros técnicos como Unity Ads.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Política de privacidade</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Política de privacidade</a></li></ul></section><section><h2>4) Sua escolha</h2><p>Você pode permitir ou recusar anúncios personalizados no aplicativo em Configurações &gt; Anúncios. Se recusar, anúncios não personalizados ainda poderão aparecer.</p><h2>5) Retenção e segurança</h2><p>Os dados são mantidos apenas pelo tempo necessário para as finalidades descritas e de acordo com as obrigações legais aplicáveis. São usadas medidas razoáveis para protegê-los.</p><h2>6) Contato e direitos</h2><p>Para pedidos de acesso, exclusão ou oposição: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) Atualizações</h2><p>Esta página pode mudar. A data indicada será atualizada em caso de alteração substancial.</p></section></div></section>
+
+    <section class="lang-section" id="lang-ko" data-lang="ko" lang="ko"><header><h1>VBlocks — 개인정보 처리방침</h1><p class="subtitle">최종 업데이트: <span class="date-ko">2026-12-31</span> — 게시자: <strong>VBoldStudio</strong></p></header><section class="card"><p>이 페이지는 VBlocks가 Google AdMob 및 기술 파트너를 통해 광고를 표시하기 위해 특정 데이터를 처리하는 방식을 간략하게 설명합니다. 중요: 맞춤형 광고에 대한 동의는 앱 내부 설정에서만 관리됩니다.</p></section><div class="grid"><section><h2>1) 처리되는 데이터</h2><ul><li>사용 가능한 경우 기기 광고 ID.</li><li>기기 모델, 언어, 앱 버전 등 기본 기술 데이터.</li><li>광고 제공 및 측정 정보.</li><li>앱에 저장된 허용 또는 거부 선택.</li></ul><h2>2) 목적</h2><ul><li>광고 표시 및 성과 측정.</li><li>부정행위 방지 및 보안 개선.</li><li>사용자가 허용한 경우에만 광고 맞춤화.</li></ul><h2>3) 파트너</h2><p>VBlocks는 광고를 위해 Google AdMob 및 Unity Ads와 같은 기술 파트너를 사용합니다.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — 개인정보 처리방침</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — 개인정보 처리방침</a></li></ul></section><section><h2>4) 사용자의 선택</h2><p>앱의 설정 &gt; 광고에서 맞춤형 광고를 허용하거나 거부할 수 있습니다. 거부해도 맞춤형이 아닌 광고가 표시될 수 있습니다.</p><h2>5) 보유 및 보안</h2><p>데이터는 위 목적 및 적용되는 법적 의무에 따라 필요한 기간에만 보유됩니다. 데이터 보호를 위해 합리적인 조치를 적용합니다.</p><h2>6) 문의 및 권리</h2><p>열람, 삭제 또는 이의 제기 요청: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) 업데이트</h2><p>이 페이지는 변경될 수 있으며 중요한 변경이 발생하면 위 날짜가 갱신됩니다.</p></section></div></section>
+
+    <section class="lang-section" id="lang-ja" data-lang="ja" lang="ja"><header><h1>VBlocks — プライバシーポリシー</h1><p class="subtitle">最終更新日: <span class="date-ja">2026-12-31</span> — パブリッシャー: <strong>VBoldStudio</strong></p></header><section class="card"><p>このページでは、VBlocksがGoogle AdMobと技術パートナーを通じて広告を表示するために特定のデータを扱う方法を簡潔に説明します。重要：パーソナライズ広告への同意はアプリ内の設定でのみ管理されます。</p></section><div class="grid"><section><h2>1) 処理されるデータ</h2><ul><li>利用可能な場合の端末の広告ID。</li><li>端末モデル、言語、アプリのバージョンなどの基本的な技術データ。</li><li>広告の配信および測定情報。</li><li>アプリ内に保存された許可または拒否の選択。</li></ul><h2>2) 目的</h2><ul><li>広告を表示し、パフォーマンスを測定する。</li><li>不正行為を防止し、セキュリティを向上させる。</li><li>許可した場合に限り広告をパーソナライズする。</li></ul><h2>3) パートナー</h2><p>VBlocksは広告にGoogle AdMobとUnity Adsなどの技術パートナーを使用します。</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — プライバシーポリシー</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — プライバシーポリシー</a></li></ul></section><section><h2>4) ユーザーの選択</h2><p>アプリの設定 &gt; 広告で、パーソナライズ広告を許可または拒否できます。 拒否してもパーソナライズされていない広告が表示される場合があります。</p><h2>5) 保存期間とセキュリティ</h2><p>データは上記の目的および適用される法的義務に必要な期間に限り保存されます。 保護のため合理的な措置が講じられています。</p><h2>6) お問い合わせと権利</h2><p>アクセス、削除、異議申立てのご依頼： <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) 更新</h2><p>このページは変更されることがあります。重要な変更があった場合は上記の日付が更新されます。</p></section></div></section>
+
+    <section class="lang-section" id="lang-id" data-lang="id" lang="id"><header><h1>VBlocks — Kebijakan privasi</h1><p class="subtitle">Pembaruan terakhir: <span class="date-id">2026-12-31</span> — Penerbit: <strong>VBoldStudio</strong></p></header><section class="card"><p>Halaman ini menjelaskan secara ringkas bagaimana VBlocks menangani data tertentu untuk menampilkan iklan melalui Google AdMob dan mitra teknis. Penting: persetujuan untuk iklan yang dipersonalisasi hanya dikelola di pengaturan dalam aplikasi.</p></section><div class="grid"><section><h2>1) Data yang diproses</h2><ul><li>ID iklan perangkat jika tersedia.</li><li>Data teknis dasar seperti model perangkat, bahasa, dan versi aplikasi.</li><li>Informasi penayangan dan pengukuran iklan.</li><li>Pilihan mengizinkan atau menolak yang tersimpan di aplikasi.</li></ul><h2>2) Tujuan</h2><ul><li>Menampilkan iklan dan mengukur performa.</li><li>Mencegah penipuan dan meningkatkan keamanan.</li><li>Mempersonalisasi iklan hanya jika Anda mengizinkannya.</li></ul><h2>3) Mitra</h2><p>Untuk iklan, VBlocks menggunakan Google AdMob dan mitra teknis seperti Unity Ads.</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Kebijakan privasi</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Kebijakan privasi</a></li></ul></section><section><h2>4) Pilihan Anda</h2><p>Anda dapat mengizinkan atau menolak iklan yang dipersonalisasi melalui Setelan &gt; Iklan di aplikasi. Jika ditolak, iklan yang tidak dipersonalisasi masih dapat ditampilkan.</p><h2>5) Retensi dan keamanan</h2><p>Data hanya disimpan selama diperlukan untuk tujuan di atas dan sesuai dengan kewajiban hukum yang berlaku. Langkah-langkah yang wajar digunakan untuk melindunginya.</p><h2>6) Kontak dan hak</h2><p>Untuk permintaan akses, penghapusan, atau keberatan: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p><h2>7) Pembaruan</h2><p>Halaman ini dapat berubah. Tanggal di atas akan diperbarui jika terjadi perubahan penting.</p></section></div></section>
+
+    <footer class="footer">
           <div>© <span id="year">—</span> <strong>Vboldstudio</strong></div>
-          <div>Contact: <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></div>
+          <div><span id="footerContact">Contact: </span><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></div>
     </footer>
     </div>
   </main>
 
   <script>
-    (function(){
-      "use strict";
-      const DEFAULT_LANG = "en";
-      const STORAGE_KEY = "vblocks_privacy_lang";
-      const now = new Date();
-      const pad = (n)=> String(n).padStart(2,'0');
-      const fr = `${pad(now.getDate())}/${pad(now.getMonth()+1)}/${now.getFullYear()}`;
-      const iso = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
-
-      document.querySelectorAll(".date-fr").forEach(el => el.textContent = fr);
-      document.querySelectorAll(".date-en").forEach(el => el.textContent = iso);
-      document.getElementById("year").textContent = String(now.getFullYear());
-
-      function safeGet(k){ try { return localStorage.getItem(k); } catch(_) { return null; } }
-      function safeSet(k,v){ try { localStorage.setItem(k,v); } catch(_) {} }
-
-      const chips = Array.from(document.querySelectorAll("#langChips [data-lang]"));
-      const sections = Array.from(document.querySelectorAll(".lang-section"));
-
-      function setLang(lang){
-        if(!sections.some(s => s.dataset.lang === lang)) lang = DEFAULT_LANG;
-        sections.forEach(s => s.classList.toggle("active", s.dataset.lang === lang));
-        chips.forEach(btn => {
-          const isActive = btn.dataset.lang === lang;
-          btn.classList.toggle("active", isActive);
-          btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-        });
-        document.documentElement.setAttribute("lang", lang);
-        safeSet(STORAGE_KEY, lang);
-      }
-
-      chips.forEach(btn => btn.addEventListener("click", () => setLang(btn.dataset.lang)));
-
-      let init = safeGet(STORAGE_KEY);
-      if(!init){
-        const nav = (navigator.language || "en").toLowerCase();
-        init = nav.startsWith("fr") ? "fr" : "en";
-      }
-
-      setLang(init);
-    })();
-  </script>
+(()=>{"use strict";
+const meta={"en":["Privacy policy","Language","VBoldStudio home","Page visuals","Contact","Last updated","Publisher","Open"],"fr":["Politique de confidentialité","Choix de langue","Accueil VBoldStudio","Visuels de la page","Contact","Dernière mise à jour","Éditeur","Ouvrir"],"de":["Datenschutzerklärung","Sprache","VBoldStudio Startseite","Spielbilder","Kontakt","Letzte Aktualisierung","Herausgeber","Öffnen"],"es":["Política de privacidad","Idioma","Inicio de VBoldStudio","Imágenes del juego","Contacto","Última actualización","Editor","Abrir"],"it":["Informativa sulla privacy","Lingua","Pagina iniziale VBoldStudio","Immagini di gioco","Contatto","Ultimo aggiornamento","Editore","Apri"],"pt-PT":["Política de privacidade","Idioma","Página inicial da VBoldStudio","Imagens do jogo","Contacto","Última atualização","Editor","Abrir"],"pt-BR":["Política de privacidade","Idioma","Página inicial da VBoldStudio","Imagens do jogo","Contato","Última atualização","Editora","Abrir"],"ko":["개인정보 처리방침","언어","VBoldStudio 홈페이지","게임 이미지","문의","최종 업데이트","게시자","열기"],"ja":["プライバシーポリシー","言語","VBoldStudio ホーム","ゲーム画像","お問い合わせ","最終更新日","パブリッシャー","開く"],"id":["Kebijakan privasi","Bahasa","Beranda VBoldStudio","Tampilan game","Kontak","Pembaruan terakhir","Penerbit","Buka"]};
+const legacy="vblocks_privacy_lang";
+const normalize=(v)=>{if(!v)return null;const t=String(v).toLowerCase().replace(/_/g,'-');if(t==='ptbr'||t.startsWith('pt-br'))return 'pt-BR';if(t.startsWith('pt'))return 'pt-PT';const s=t.split('-')[0];return Object.prototype.hasOwnProperty.call(meta,s)?s:null;};
+const get=k=>{try{return localStorage.getItem(k)}catch(_){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(_){}};
+const chips=[...document.querySelectorAll('#langChips button[data-lang]')];
+const sections=[...document.querySelectorAll('.lang-section')];
+function anchorLang(){const id=location.hash.slice(1);return normalize(document.getElementById(id)?.closest('.lang-section')?.dataset.lang)}
+function setLang(lang,remember=false){lang=normalize(lang)||'en';const m=meta[lang];document.documentElement.lang=lang;sections.forEach(s=>s.classList.toggle('active',s.dataset.lang===lang));chips.forEach(b=>{const on=b.dataset.lang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});document.getElementById('langChips').setAttribute('aria-label',m[1]);document.querySelectorAll('.nav-left a').forEach(a=>a.setAttribute('aria-label',m[2]));document.querySelectorAll('.shots-title').forEach(e=>e.textContent=m[3]);const contact=document.getElementById('footerContact');if(contact)contact.textContent=m[4]+': ';document.title='VBlocks — '+m[0];if(remember){put('vboldstudio_lang',lang);put(legacy,lang)}}
+const initial=anchorLang()||normalize(new URLSearchParams(location.search).get('lang'))||normalize(get('vboldstudio_lang'))||normalize(get(legacy))||normalize(navigator.language)||'en';setLang(initial);
+chips.forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang,true);if(location.hash){const target=document.querySelector('section.lang-section.active[id]');if(target){history.replaceState(null,'',location.pathname+location.search+'#'+target.id);target.scrollIntoView({block:'start'})}}}));
+window.addEventListener('hashchange',()=>{const v=anchorLang();if(v)setLang(v)});
+const date='2026-12-31';document.querySelectorAll('[class^=date-]').forEach(e=>e.textContent=e.classList.contains('date-fr')?'31/12/2026':date);const year=document.getElementById('year');if(year)year.textContent=String(new Date().getFullYear());
+})();
+</script>
 </body>
 </html>
