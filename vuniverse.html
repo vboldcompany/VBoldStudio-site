@@ -7,6 +7,7 @@
   <meta name="robots" content="noindex" />
   <style>
 
+
     :root{
       --bg-1:#090b16;
       --bg-2:#12182c;
@@ -520,8 +521,35 @@
     }
 
 
-    .nav{flex-wrap:wrap}.nav-right{min-width:0}.lang-switcher{flex-wrap:wrap;max-width:100%}.lang-btn{flex-shrink:0}@media(max-width:640px){.nav-right{width:100%;margin-left:0}.lang-switcher{justify-content:flex-start}.site-header{position:relative}}
-    </style>
+
+    /* Uniform language control: ten flags on desktop, two rows of five on mobile. */
+    .nav{flex-wrap:wrap}
+    .nav-right{min-width:0}
+    .lang-switcher{display:grid;grid-template-columns:repeat(10,46px);gap:8px;max-width:100%;justify-content:end}
+    .lang-btn{width:46px;height:40px;flex-shrink:0}
+    @media(max-width:860px){.lang-switcher{grid-template-columns:repeat(5,46px)}}
+    @media(max-width:640px){.nav-right{width:100%;margin-left:0;justify-content:flex-start}.lang-switcher{justify-content:start}.site-header{position:relative}}
+
+    /* Shared privacy page geometry and anchors. */
+    .policy-shell{width:100%;max-width:none;overflow-wrap:anywhere}
+    .policy-shell .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+    .policy-shell .grid>section{min-width:0}
+    .policy-item{padding:0;margin:0 0 24px;background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none}
+    .policy-item>h2{font-size:20px;margin:0 0 12px;line-height:1.35}
+    .section-ref{display:block;color:var(--muted);font-size:12px;margin:0 0 4px;line-height:1.4;font-variant-numeric:tabular-nums}
+    #privacy,.policy-shell [id]{scroll-margin-top:96px}
+    .policy-shell a{text-decoration:underline;text-underline-offset:.18em}
+    .policy-shell a:focus-visible,.lang-btn:focus-visible{outline:2px solid #cfe0ff;outline-offset:3px}
+    .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .quick a,.cta{display:inline-flex;align-items:center;font-size:.95rem;font-weight:650;line-height:1.35;padding:9px 14px;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:rgba(255,255,255,.08);text-decoration:none;color:var(--text)}
+    .quick a:hover,.cta:hover{background:rgba(255,255,255,.15)}
+    .cta{margin-top:12px}
+    .shot-card{margin:0}
+    .fallback{margin:10px auto;text-align:center}
+    @media(max-width:860px){.policy-shell .grid{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:640px){#privacy,.policy-shell [id]{scroll-margin-top:16px}.quick a{padding:8px 11px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
 <noscript><style>.lang-section{display:block !important}.lang-switcher{display:none!important}</style></noscript>
 </head>
 
@@ -708,6 +736,7 @@
           <p>
             For any request (access, deletion, objection, etc.): <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.
           </p>
+              <p>You may also lodge a complaint with the competent data protection authority, where applicable.</p>
         </section>
       </div>
     </section>
@@ -780,6 +809,7 @@
           <p>
             Pour toute demande : <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.
           </p>
+              <p>Vous pouvez aussi saisir l’autorité de protection des données compétente (en France, la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>).</p>
         </section>
       </div>
     </section>
@@ -836,6 +866,7 @@
 
           <h2>7) Kontakt</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>Du kannst gegebenenfalls auch Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einlegen.</p>
         </section>
       </div>
     </section>
@@ -892,6 +923,7 @@
 
           <h2>7) Contatto</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>Puoi inoltre presentare un reclamo all’autorità competente per la protezione dei dati, ove applicabile.</p>
         </section>
       </div>
     </section>
@@ -949,6 +981,7 @@
 
           <h2>7) Contacto</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>Podes também apresentar uma reclamação à autoridade de proteção de dados competente, quando aplicável.</p>
         </section>
       </div>
     </section>
@@ -1005,6 +1038,7 @@
 
           <h2>7) Contato</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>Você também pode apresentar uma reclamação à autoridade de proteção de dados competente, quando aplicável.</p>
         </section>
       </div>
     </section>
@@ -1061,6 +1095,7 @@
 
           <h2>7) 문의</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>해당하는 경우 관할 개인정보 보호 감독기관에 불만을 제기할 수도 있습니다.</p>
         </section>
       </div>
     </section>
@@ -1117,6 +1152,7 @@
 
           <h2>7) 連絡先</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>該当する場合、管轄のデータ保護当局に苦情を申し立てることもできます。</p>
         </section>
       </div>
     </section>
@@ -1173,13 +1209,15 @@
 
           <h2>7) Kontak</h2>
           <p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p>
+              <p>Jika berlaku, Anda juga dapat mengajukan pengaduan kepada otoritas perlindungan data yang berwenang.</p>
         </section>
       </div>
     </section>
 
     <hr>
 
-    <section class="lang-section" id="lang-es" data-lang="es" lang="es"><header><h1>VUniverse — Política de privacidad (resumen)</h1><p class="subtitle">Última actualización: <span class="date-es">2026-12-31</span> — Editor: <strong>VBoldStudio</strong></p></header><section class="card"><p>Esta página explica brevemente cómo VUniverse trata ciertos datos para mostrar anuncios mediante Google AdMob y socios, y para gestionar el perfil de juego (progreso, contenido desbloqueado, moneda y objetos virtuales). Importante: el consentimiento para anuncios personalizados se gestiona únicamente en la aplicación (Ajustes).</p></section><div class="grid"><section><h2>1) Datos tratados (resumen)</h2><ul><li>Publicidad: ID publicitario del dispositivo (GAID/IDFA cuando esté disponible), entrega y medición de anuncios (impresiones, clics) y señales antifraude.</li><li>Datos técnicos: dispositivo y sistema operativo, idioma, versión de la aplicación y eventos técnicos (fallos y errores) para mejorar la estabilidad.</li><li>Perfil de juego: un identificador técnico del perfil (a menudo creado automáticamente), progreso, contenido desbloqueado, preferencias (p. ej., idioma) y saldos (si procede).</li><li>Compras: datos necesarios para validar las compras integradas (p. ej., «Sin anuncios», paquetes o desbloqueos) a través de la tienda (Google/Apple).</li><li>Consentimiento publicitario: tu elección de permitir o denegar, almacenada en la aplicación.</li></ul><h2>2) Finalidades</h2><ul><li>Mostrar anuncios y medir su rendimiento.</li><li>Prevenir el fraude y garantizar la seguridad.</li><li>Personalizar la publicidad si se ha autorizado.</li><li>Gestionar el juego (perfil, progreso, compras, desbloqueos).</li></ul><h2>3) Socios</h2><p>Para los anuncios, la aplicación utiliza Google AdMob y puede recurrir a socios técnicos (por ejemplo, Unity Ads). Estos aplican sus propias políticas de privacidad:</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Política de privacidad</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Política de privacidad</a></li></ul></section><section><h2>4) Tu elección</h2><p>Puedes permitir o denegar anuncios personalizados en la aplicación: Ajustes &gt; Anuncios. Si los rechazas, pueden seguir apareciendo anuncios no personalizados.</p><h2>5) Progreso y almacenamiento</h2><p>El juego puede almacenar información localmente (preferencias, estado de sesión) y/o en línea para proteger el perfil y los desbloqueos (progreso, objetos, monedas, etc.). Esto ayuda a evitar la pérdida de datos y protege las compras.</p><h2>6) Compras «Sin anuncios»</h2><p>La compra «Sin anuncios» desactiva los anuncios intersticiales. Los anuncios con recompensa (si se ofrecen) pueden seguir disponibles porque se activan voluntariamente para obtener una recompensa.</p><h2>7) Contacto</h2><p>Para cualquier solicitud (acceso, supresión, oposición, etc.): <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p></section></div></section>
+    <section class="lang-section" id="lang-es" data-lang="es" lang="es"><header><h1>VUniverse — Política de privacidad (resumen)</h1><p class="subtitle">Última actualización: <span class="date-es">2026-12-31</span> — Editor: <strong>VBoldStudio</strong></p></header><section class="card"><p>Esta página explica brevemente cómo VUniverse trata ciertos datos para mostrar anuncios mediante Google AdMob y socios, y para gestionar el perfil de juego (progreso, contenido desbloqueado, moneda y objetos virtuales). Importante: el consentimiento para anuncios personalizados se gestiona únicamente en la aplicación (Ajustes).</p></section><div class="grid"><section><h2>1) Datos tratados (resumen)</h2><ul><li>Publicidad: ID publicitario del dispositivo (GAID/IDFA cuando esté disponible), entrega y medición de anuncios (impresiones, clics) y señales antifraude.</li><li>Datos técnicos: dispositivo y sistema operativo, idioma, versión de la aplicación y eventos técnicos (fallos y errores) para mejorar la estabilidad.</li><li>Perfil de juego: un identificador técnico del perfil (a menudo creado automáticamente), progreso, contenido desbloqueado, preferencias (p. ej., idioma) y saldos (si procede).</li><li>Compras: datos necesarios para validar las compras integradas (p. ej., «Sin anuncios», paquetes o desbloqueos) a través de la tienda (Google/Apple).</li><li>Consentimiento publicitario: tu elección de permitir o denegar, almacenada en la aplicación.</li></ul><h2>2) Finalidades</h2><ul><li>Mostrar anuncios y medir su rendimiento.</li><li>Prevenir el fraude y garantizar la seguridad.</li><li>Personalizar la publicidad si se ha autorizado.</li><li>Gestionar el juego (perfil, progreso, compras, desbloqueos).</li></ul><h2>3) Socios</h2><p>Para los anuncios, la aplicación utiliza Google AdMob y puede recurrir a socios técnicos (por ejemplo, Unity Ads). Estos aplican sus propias políticas de privacidad:</p><ul><li><a class="mail" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob — Política de privacidad</a></li><li><a class="mail" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads — Política de privacidad</a></li></ul></section><section><h2>4) Tu elección</h2><p>Puedes permitir o denegar anuncios personalizados en la aplicación: Ajustes &gt; Anuncios. Si los rechazas, pueden seguir apareciendo anuncios no personalizados.</p><h2>5) Progreso y almacenamiento</h2><p>El juego puede almacenar información localmente (preferencias, estado de sesión) y/o en línea para proteger el perfil y los desbloqueos (progreso, objetos, monedas, etc.). Esto ayuda a evitar la pérdida de datos y protege las compras.</p><h2>6) Compras «Sin anuncios»</h2><p>La compra «Sin anuncios» desactiva los anuncios intersticiales. Los anuncios con recompensa (si se ofrecen) pueden seguir disponibles porque se activan voluntariamente para obtener una recompensa.</p><h2>7) Contacto</h2><p>Para cualquier solicitud (acceso, supresión, oposición, etc.): <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p>
+              <p>También puedes presentar una reclamación ante la autoridad de protección de datos competente, cuando corresponda.</p></section></div></section>
 
     <footer class="footer">
       <div>© <span id="year">—</span> <strong>Vboldstudio</strong></div>
