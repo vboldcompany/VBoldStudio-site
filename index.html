@@ -226,7 +226,7 @@
 
     .apps-grid{
       display:grid;
-      grid-template-columns:repeat(4, 1fr);
+      grid-template-columns:repeat(5, minmax(0, 1fr));
       gap:22px;
     }
 
@@ -334,6 +334,15 @@
       text-align:center;
       color:rgba(255,255,255,0.58);
       font-size:0.95rem;
+    }
+
+    #apps .app-box{height:100%}
+    @media (min-width:641px) and (max-width:1024px){
+      .apps-grid > .app-item:last-child:nth-child(odd){
+        grid-column:1 / -1;
+        width:calc(50% - 11px);
+        justify-self:center;
+      }
     }
 
     @media (max-width: 1024px){
@@ -516,6 +525,16 @@
               <div class="app-sub" data-i18n="app_vfindz_sub">Explore ton monde quotidien, relève des défis photo et défie tes amis</div>
             </div>
           </a>
+
+          <a class="app-item" href="goblo.html">
+            <div class="app-box">
+              <div class="app-thumb">
+                <img class="app-logo" src="assets/logos/goblo-icone.png" alt="" width="512" height="512" />
+              </div>
+              <div class="app-name">Goblo</div>
+              <div class="app-sub" data-i18n="app_goblo_sub">Avale la ville, grandis et bats ton record dans trois mondes</div>
+            </div>
+          </a>
         </div>
       </div>
     </section>
@@ -562,6 +581,7 @@
         app_vuniverse_sub: "Dirige des univers, fais tes choix et surtout garde l’équilibre",
         app_vblocks_sub: "Un jeu de blocs casual. Chill ou intense, à toi de voir",
         app_vfindz_sub: "Explore ton monde quotidien, relève des défis photo et défie tes amis",
+        app_goblo_sub: "Avale la ville, grandis et bats ton record dans trois mondes",
         studio_title: "Le studio",
         studio_subtitle: "VBoldStudio développe des projets originaux avec une attention portée à l’identité visuelle, à la cohérence globale et à l’expérience utilisateur.",
         vision_title: "Vision",
@@ -578,6 +598,7 @@
         app_vuniverse_sub: "Rule universes, make your choices, and above all keep the balance",
         app_vblocks_sub: "A casual block game. Chill or intense, it’s up to you",
         app_vfindz_sub: "Explore your everyday world, take on photo challenges, and challenge your friends",
+        app_goblo_sub: "Swallow the city, grow bigger and beat your best in three worlds",
         studio_title: "The studio",
         studio_subtitle: "VBoldStudio develops original projects with a strong focus on visual identity, overall consistency, and user experience.",
         vision_title: "Vision",
@@ -594,6 +615,7 @@
         app_vuniverse_sub: "Dirige universos, toma tus decisiones y, sobre todo, mantén el equilibrio",
         app_vblocks_sub: "Un juego de bloques casual. Relajado o intenso, tú decides",
         app_vfindz_sub: "Explora tu mundo cotidiano, supera desafíos de fotos y reta a tus amigos",
+        app_goblo_sub: "Devora la ciudad, crece y supera tu récord en tres mundos",
         studio_title: "El estudio",
         studio_subtitle: "VBoldStudio desarrolla proyectos originales con especial atención a la identidad visual, la coherencia global y la experiencia de usuario.",
         vision_title: "Visión",
@@ -610,6 +632,7 @@
         app_vuniverse_sub: "Lenke Universen, triff deine Entscheidungen und halte vor allem das Gleichgewicht",
         app_vblocks_sub: "Ein lockeres Blockspiel. Entspannt oder intensiv, du entscheidest",
         app_vfindz_sub: "Erkunde deine Alltagswelt, meistere Foto-Challenges und fordere deine Freunde heraus",
+        app_goblo_sub: "Verschlinge die Stadt, wachse und knacke deinen Rekord in drei Welten",
         studio_title: "Das Studio",
         studio_subtitle: "VBoldStudio entwickelt originelle Projekte mit besonderem Fokus auf visuelle Identität, Gesamtkohärenz und Nutzererlebnis.",
         vision_title: "Vision",
@@ -626,6 +649,7 @@
         app_vuniverse_sub: "Guida universi, fai le tue scelte e soprattutto mantieni l’equilibrio",
         app_vblocks_sub: "Un gioco di blocchi casual. Rilassato o intenso, decidi tu",
         app_vfindz_sub: "Esplora il tuo mondo quotidiano, affronta sfide fotografiche e sfida i tuoi amici",
+        app_goblo_sub: "Divora la città, cresci e supera il tuo record in tre mondi",
         studio_title: "Lo studio",
         studio_subtitle: "VBoldStudio sviluppa progetti originali con grande attenzione all’identità visiva, alla coerenza generale e all’esperienza utente.",
         vision_title: "Visione",

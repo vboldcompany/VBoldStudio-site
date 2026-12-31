@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/logos/goblo-icone.png" />
+  <title>Goblo — Politique de confidentialité / Privacy policy — VBoldStudio</title>
+  <meta name="description" content="Goblo sur Android. Politique de confidentialité et contact de VBoldStudio. Privacy policy and contact details in English and French." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <style>
+
+    :root{
+      --bg-1:#090b16;
+      --bg-2:#12182c;
+      --bg-3:#2c1845;
+      --bg-4:#5b224c;
+
+      --text:#f8f9ff;
+      --muted:rgba(255,255,255,0.74);
+      --line:rgba(255,255,255,0.10);
+
+      --doc-bg:#ffffff;
+      --doc-ink:#1b1f24;
+      --doc-muted:#5b6470;
+      --doc-line:#e6e9ef;
+      --doc-card:#f6f8fb;
+      --brand:#2f7cf6;
+
+      --card-shadow:0 18px 50px rgba(0,0,0,0.32);
+      --doc-shadow:0 26px 70px rgba(0,0,0,0.28);
+
+      --radius-xl:30px;
+      --radius-lg:24px;
+      --radius-md:18px;
+
+      --max-width:1160px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    html,body{margin:0;padding:0}
+    body{
+      font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 10% 15%, rgba(88,130,255,0.22), transparent 24%),
+        radial-gradient(circle at 85% 20%, rgba(255,90,180,0.16), transparent 22%),
+        radial-gradient(circle at 50% 85%, rgba(0,220,255,0.09), transparent 24%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2) 38%, var(--bg-3) 68%, var(--bg-4));
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      opacity:0.16;
+      background:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size:38px 38px;
+      mask-image:linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.08));
+    }
+
+    a{color:inherit;text-decoration:none}
+    .container{width:min(var(--max-width), calc(100% - 32px)); margin:0 auto}
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:30;
+      background:rgba(8,10,20,0.34);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(255,255,255,0.06);
+    }
+
+    .nav{
+      min-height:76px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:nowrap;
+    }
+
+    .nav-left{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .nav-right{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      margin-left:auto;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .back-home{
+      width:46px;
+      height:46px;
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid rgba(255,255,255,0.14);
+      background:linear-gradient(135deg, rgba(255,255,255,0.20), rgba(255,255,255,0.06));
+      box-shadow:0 10px 28px rgba(0,0,0,0.22);
+      color:#fff;
+      flex:0 0 46px;
+      transition:0.22s ease;
+    }
+
+    .back-home:hover{
+      transform:translateY(-2px);
+      background:linear-gradient(135deg, rgba(255,255,255,0.26), rgba(255,255,255,0.10));
+    }
+
+    .back-home svg{
+      width:20px;
+      height:20px;
+      display:block;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      min-width:0;
+    }
+
+    .brand-mark{
+      width:46px;
+      height:46px;
+      border-radius:15px;
+      display:grid;
+      place-items:center;
+      border:1px solid rgba(255,255,255,0.14);
+      background:linear-gradient(135deg, rgba(255,255,255,0.20), rgba(255,255,255,0.06));
+      box-shadow:0 10px 28px rgba(0,0,0,0.22);
+      overflow:hidden;
+      flex:0 0 46px;
+    }
+
+    .brand-mark img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .brand-text strong{
+      display:block;
+      font-size:1.06rem;
+      letter-spacing:0.4px;
+    }
+
+    main{padding:0 0 48px}
+
+    .hero{
+      padding:56px 0 18px;
+    }
+
+    .hero-card{
+      padding:34px;
+      border-radius:30px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+
+    .app-top{
+      display:grid;
+      grid-template-columns:160px 1fr;
+      gap:28px;
+      align-items:center;
+    }
+
+    .app-logo-shell{
+      width:160px;
+      aspect-ratio:1/1;
+      border-radius:32px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.14);
+      background:linear-gradient(145deg, rgba(255,255,255,0.14), rgba(255,255,255,0.05));
+      box-shadow:inset 0 1px 0 rgba(255,255,255,0.08), 0 14px 34px rgba(0,0,0,0.18);
+    }
+
+    .app-logo-shell img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .app-kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.10);
+      border:1px solid rgba(255,255,255,0.12);
+      color:rgba(255,255,255,0.84);
+      font-size:0.88rem;
+      margin-bottom:12px;
+    }
+
+    .hero-title{
+      margin:0 0 12px;
+      font-size:clamp(2.2rem, 5vw, 4rem);
+      line-height:0.95;
+      letter-spacing:-1.4px;
+      text-shadow:0 10px 30px rgba(0,0,0,0.35);
+    }
+
+    .hero-desc{
+      margin:0;
+      max-width:760px;
+      color:var(--muted);
+      font-size:1.04rem;
+      line-height:1.75;
+    }
+
+    .hero-lang{
+      display:none;
+    }
+
+    .app-kicker,
+    .shots-note,
+    .shot-placeholder{
+      display:none !important;
+    }
+
+    .shots{
+      padding:10px 0 0;
+    }
+
+    .shots-head{
+      margin:0 0 14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    .shots-title{
+      margin:0;
+      font-size:1.32rem;
+      letter-spacing:-0.4px;
+    }
+
+    .shots-note{
+      color:var(--muted);
+      font-size:0.94rem;
+    }
+
+    .shots-grid{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:18px;
+    }
+
+    .shot-card{
+      padding:14px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+    }
+
+    .shot-frame{
+      position:relative;
+      aspect-ratio:10/18;
+      border-radius:20px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.12);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.16), transparent 24%),
+        linear-gradient(160deg, rgba(255,255,255,0.10), rgba(255,255,255,0.03));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .shot-frame img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .shot-placeholder{
+      position:absolute;
+      inset:0;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:18px;
+      text-align:center;
+      color:rgba(255,255,255,0.84);
+    }
+
+    .shot-placeholder strong{
+      font-size:1.02rem;
+      letter-spacing:0.2px;
+    }
+
+    .shot-placeholder span{
+      font-size:0.86rem;
+      color:rgba(255,255,255,0.64);
+      line-height:1.5;
+    }
+
+    .shot-meta{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-top:12px;
+      color:rgba(255,255,255,0.78);
+      font-size:0.88rem;
+    }
+
+    .shot-badge{
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.10);
+      font-size:0.78rem;
+      letter-spacing:0.2px;
+    }
+
+    .policy-shell{
+      margin-top:26px;
+      padding:0;
+      background:transparent;
+      color:var(--text);
+      border-radius:0;
+      box-shadow:none;
+    }
+
+    .langbar{
+      display:none;
+    }
+
+    .chips,.lang-switcher{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      align-items:center;
+    }
+
+    .chip,.lang-btn{
+      width:46px;
+      height:40px;
+      border:none;
+      border-radius:12px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.10);
+      color:#fff;
+      cursor:pointer;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      transition:0.22s ease;
+      box-shadow:0 8px 22px rgba(0,0,0,0.18);
+      padding:0;
+      font-size:14px;
+      font-family:inherit;
+    }
+
+    .chip:hover,.lang-btn:hover{
+      transform:translateY(-2px);
+      background:rgba(255,255,255,0.13);
+      border-color:rgba(255,255,255,0.18);
+    }
+
+    .chip[aria-pressed="true"], .lang-btn.active{
+      background:rgba(255,255,255,0.18);
+      border-color:rgba(255,255,255,0.28);
+    }
+
+    .flag,.flagSvg{
+      width:22px;
+      height:22px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:999px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.10);
+      background:#fff;
+      flex:0 0 22px;
+    }
+
+    .flag svg, .flagSvg svg, .lang-btn svg{
+      width:100%;
+      height:100%;
+      display:block;
+    }
+
+    .lang-btn svg{
+      width:24px;
+      height:18px;
+      display:block;
+      border-radius:3px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.25);
+    }
+
+    .mono{
+      font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      background:rgba(255,255,255,0.10);
+      color:#f8f9ff;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,0.12);
+      font-size:12px;
+    }
+
+    .grid,.split{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .lang-section > header{
+      padding:24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+      margin-bottom:18px;
+    }
+
+    .split > section{
+      padding:24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+
+    h1,h2,h3{color:var(--text)}
+    h1{margin:0 0 8px;font-size:28px}
+    h2{margin:0 0 12px;font-size:20px}
+    p,li{line-height:1.7;color:var(--muted)}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+    .card{
+      background:rgba(255,255,255,0.07);
+      color:var(--text);
+      border:1px solid rgba(255,255,255,0.10);
+      border-radius:24px;
+      padding:24px;
+      margin:0 0 18px;
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+    .mail,a.mail{
+      color:#cfe0ff;
+    }
+    .footer{
+      color:rgba(255,255,255,0.64);
+      font-size:13px;
+      margin-top:18px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px 24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+
+    hr{
+      display:none;
+    }
+
+    .lang-section{display:none}
+    .lang-section.active{display:block}
+    .hero-lang.active{display:block}
+
+    @media (max-width:1024px){
+      .shots-grid{grid-template-columns:1fr 1fr}
+    }
+
+    @media (max-width:860px){
+      .grid,.split{grid-template-columns:1fr}
+      .app-top{grid-template-columns:1fr; text-align:center}
+      .app-logo-shell{margin:0 auto}
+      .hero-desc{margin:0 auto}
+    }
+
+    @media (max-width:640px){
+      .container{width:min(var(--max-width), calc(100% - 20px))}
+      .nav{min-height:auto;padding:14px 0}
+      .hero{padding:38px 0 10px}
+      .hero-card{padding:22px}
+      .policy-shell{padding:0}
+      .shots-grid{grid-template-columns:1fr}
+    }
+
+
+    /* Goblo */
+    :root{--muted:#e3e5f6}
+    .site-header{background:rgba(9,11,26,.88)}
+    html{scroll-behavior:auto}
+    #privacy,article[id],.card[id]{scroll-margin-top:94px}
+    .hero{padding:36px 0 22px}
+    .hero-title{font-size:clamp(2.5rem,5vw,3.8rem)}
+    .cta,.quick a{display:inline-flex;align-items:center;font-weight:650;line-height:1.35;
+      min-height:44px;padding:10px 16px;border-radius:14px}
+    .cta{margin-top:16px;background:#ffe084;color:#231644}
+    .cta:hover{background:#ffefb5}
+    .shots-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .shot-card{margin:0;min-width:0}
+    .shot-frame{aspect-ratio:9/16}
+    .shot-meta{font-size:1rem;font-weight:600;color:#fff}
+    .shot-badge{font-variant-numeric:tabular-nums}
+    .policy-shell{max-width:904px;margin:42px auto 0;overflow-wrap:anywhere}
+    .policy-shell h2{font-size:clamp(1.6rem,3.5vw,2.25rem);letter-spacing:-.03em}
+    .policy-shell h3{margin:0 0 10px;font-size:1.28rem;line-height:1.3}
+    .policy-shell p{max-width:78ch;margin:.75em 0;line-height:1.7}
+    .policy-shell p:last-child{margin-bottom:0}
+    .policy-shell .card,.policy-shell .lang-section>header{padding:clamp(18px,3vw,34px);background:rgba(13,17,42,.72)}
+    .policy-shell .lang-section>header{background:linear-gradient(115deg,#353170,#2d2558)}
+    .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .quick a{background:rgba(255,255,255,.11);color:white}
+    .quick a:hover{background:rgba(255,255,255,.2)}
+    .section-ref{display:block;color:#9cecf1;font-weight:650;font-size:.86rem;
+      font-variant-numeric:tabular-nums;margin-bottom:8px}
+    .card a,.mail,.footer a,.fallback a{color:#c6ebff;text-decoration:underline;text-underline-offset:.2em}
+    .card a:hover,.mail:hover{color:white}
+    :focus-visible{outline:3px solid #ffe084;outline-offset:3px}
+    .footer{max-width:904px;margin-inline:auto;overflow-wrap:anywhere;color:var(--muted)}
+    .fallback{margin:10px auto;text-align:center}
+    @media(max-width:860px){
+      .app-top{grid-template-columns:114px 1fr;text-align:left;gap:20px}
+      .app-logo-shell{width:114px;border-radius:24px}
+      .shot-card{padding:9px;border-radius:18px}
+      .shots-grid{gap:10px}
+      .shot-frame{border-radius:14px}
+      .shot-meta{font-size:.875rem;gap:4px;justify-content:center;text-align:center}
+      .shot-badge{display:none}
+    }
+    @media(max-width:640px){
+      .hero{padding:16px 0 14px}
+      .hero-card{padding:18px;border-radius:24px}
+      .app-top{grid-template-columns:74px 1fr;gap:14px}
+      .app-logo-shell{width:74px;border-radius:17px}
+      .app-top>.copy{display:contents}
+      .hero-title{margin:0}
+      .hero-lang{grid-column:1/-1}
+      .hero-desc{line-height:1.55;font-size:1rem}
+      .cta{width:100%;margin-top:14px;justify-content:center;text-align:center}
+      .shots-grid{gap:6px}
+      .shot-card{padding:3px;border-radius:13px}
+      .shot-frame{border-radius:10px}
+      .shot-meta{font-size:.78rem;margin:6px 0;line-height:1.3;min-height:2.6em}
+      .shots-title{font-size:1.16rem}
+      .shots-head{margin-bottom:10px}
+      .nav-left,.brand,.nav,.lang-switcher{gap:7px}
+      .lang-btn{width:42px;height:42px}
+      .back-home,.brand-mark{width:38px;height:38px;flex-basis:38px}
+      .brand-text strong{font-size:.94rem}
+      .policy-shell{margin-top:20px}
+      .quick a{font-size:.94rem}
+      .footer{padding:18px}
+      #privacy,article[id],.card[id]{scroll-margin-top:82px}
+    }
+    @media(max-width:359px){.brand-mark{display:none}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+  <noscript><style>
+    .lang-section,.hero-lang{display:block}
+    .lang-switcher{display:none}
+    .lang-section + .lang-section{margin-top:22px}
+  </style></noscript>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container nav">
+      <div class="nav-left">
+        <a href="index.html" class="back-home" aria-label="Retour à l'accueil">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <a href="index.html" class="brand" aria-label="Retour à l'accueil VBoldStudio">
+          <div class="brand-mark">
+            <img src="assets/logos/vboldstudio-logo.png" alt="Logo VBoldStudio" />
+          </div>
+          <div class="brand-text">
+            <strong>VBoldStudio</strong>
+          </div>
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <div class="lang-switcher" id="langChips" aria-label="Choix de langue">
+        <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"/><rect width="1" height="2" x="1" fill="#FFFFFF"/><rect width="1" height="2" x="2" fill="#EF4135"/></svg></button>
+            <button class="lang-btn active" type="button" data-lang="en" aria-label="English" title="English"><svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"/><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"/><rect y="6.923" width="60" height="2.307"/><rect y="11.538" width="60" height="2.307"/><rect y="16.153" width="60" height="2.307"/><rect y="20.769" width="60" height="2.307"/><rect y="25.384" width="60" height="2.307"/></g><rect width="24" height="16.154" fill="#3C3B6E"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <noscript><p class="fallback"><a href="#privacy-fr" lang="fr">Confidentialité</a> · <a href="#privacy-en" lang="en">Privacy policy</a></p></noscript>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="app-top">
+            <div class="app-logo-shell">
+              <img src="assets/logos/goblo-icone.png" alt="" width="512" height="512" />
+            </div>
+            <div class="copy">
+              <h1 class="hero-title">Goblo</h1>
+              <div class="hero-lang lang-section active" lang="fr" data-lang="fr">
+                <p class="hero-desc">Un palmier, un taxi, puis tout un immeuble. Glisse sous les objets à ta taille pour les avaler et grandir. Jusqu’où iras-tu avant la fin du chrono ?</p>
+                <a class="cta" href="#privacy">Politique de confidentialité ↓</a>
+              </div>
+              <div class="hero-lang lang-section" lang="en" data-lang="en">
+                <p class="hero-desc">A palm tree, a taxi, then a whole building. Slide under objects that fit your mouth and grow with every bite. How big can you get before time runs out?</p>
+                <a class="cta" href="#privacy">Privacy policy ↓</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <section class="shots lang-section active" lang="fr" data-lang="fr">
+        <div class="shots-head"><h2 class="shots-title">Trois mondes à dévorer</h2></div>
+        <div class="shots-grid">
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/goblo_fr_01.webp" width="594" height="1056" alt="Goblo à un carrefour entre un taxi et des palmiers" loading="lazy" />
+            </div>
+            <figcaption class="shot-meta">Baie Mistral<span class="shot-badge" aria-hidden="true">01</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/goblo_fr_02.webp" width="594" height="1056" alt="Goblo au milieu des gâteaux et bonbons roses" loading="lazy" />
+            </div>
+            <figcaption class="shot-meta">Vallée Sucrée<span class="shot-badge" aria-hidden="true">02</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/goblo_fr_03.webp" width="594" height="1056" alt="Goblo entre des cristaux et des dômes bleus" loading="lazy" />
+            </div>
+            <figcaption class="shot-meta">Orbite Zéro<span class="shot-badge" aria-hidden="true">03</span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="shots lang-section" lang="en" data-lang="en">
+        <div class="shots-head"><h2 class="shots-title">Three worlds to devour</h2></div>
+        <div class="shots-grid">
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/goblo_en_01.webp" width="594" height="1056" alt="Goblo at a junction near a taxi and palm trees" loading="lazy" />
+            </div>
+            <figcaption class="shot-meta">Mistral Bay<span class="shot-badge" aria-hidden="true">01</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/goblo_en_02.webp" width="594" height="1056" alt="Goblo surrounded by pink cakes and candy" loading="lazy" />
+            </div>
+            <figcaption class="shot-meta">Candy Valley<span class="shot-badge" aria-hidden="true">02</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/goblo_en_03.webp" width="594" height="1056" alt="Goblo among crystals and blue domes" loading="lazy" />
+            </div>
+            <figcaption class="shot-meta">Orbit Zero<span class="shot-badge" aria-hidden="true">03</span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="privacy" class="policy-shell" tabindex="-1">
+        <article class="lang-section active" lang="fr" data-lang="fr" id="privacy-fr">
+          <header>
+            <h2>Politique de confidentialité</h2>
+            <span class="pill">Goblo · Android</span>
+            <p>Révision du <time datetime="2026-12-31">31 décembre 2026</time></p>
+            <p>Le jeu sauvegarde votre progression sur votre téléphone. Vous pouvez jouer sans compte Goblo et désactiver les statistiques et les alertes dans les réglages.</p>
+            <nav class="quick" aria-label="Accès rapide">
+              <a href="#ads-fr">Publicité</a>
+              <a href="#choices-fr">Statistiques et alertes</a>
+              <a href="#rights-fr">Mes droits et l’effacement</a>
+              <a href="#contact-fr">Contact</a>
+            </nav>
+          </header>
+          <section class="card" id="contact-fr">
+            <span aria-hidden="true" class="section-ref">01 / 12</span>
+            <h3>Qui traite les données de Goblo ?</h3>
+            <p>VBOLDStudio, éditeur de Goblo pour Android, est responsable des traitements dont il détermine les finalités et les moyens pour le jeu. Vous pouvez nous joindre à <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>. Cette politique concerne l’application <span class="mono">com.vboldstudio.goblo</span>, y compris les versions d’essai, et cette page d’information.</p>
+            <p>Vous jouez sans créer de compte Goblo. Le jeu sauvegarde votre progression sur votre appareil. Les annonces, les services de Google Play et, si vous les activez, les statistiques et les notifications peuvent échanger des données avec leurs fournisseurs.</p>
+          </section>
+          <section class="card" id="progress-fr">
+            <span aria-hidden="true" class="section-ref">02 / 12</span>
+            <h3>Votre progression sur le téléphone</h3>
+            <p>Goblo enregistre sur votre appareil la langue, les préférences, les scores, les pièces, les défis, la progression, les couleurs, coiffes, costumes et autres choix d’apparence. Le profil contient aussi les accès aux mondes, les droits achetés, les compteurs d’annonces et de bonus, des horaires de jeu et vos choix de statistiques et de notifications.</p>
+            <p>Avant de commencer ou de rejouer une manche gratuite, Goblo vérifie qu’Android signale un accès Internet validé. Ce contrôle est indépendant du consentement publicitaire et de la disponibilité des annonces. En cas de coupure, vous pouvez terminer la manche et conserver votre gain. L’accès hors ligne est possible si le droit <strong>Sans interstitiels</strong> ou le pack correspondant est déjà enregistré sur l’appareil.</p>
+            <p>Ces données permettent de reprendre le jeu, d’appliquer les limites de bonus et d’éviter un double crédit. Le studio ne gère ni compte Goblo, ni serveur de progression ou de classement. L’effacement des données locales peut entraîner la perte de la progression.</p>
+          </section>
+          <section class="card" id="ads-fr">
+            <span aria-hidden="true" class="section-ref">03 / 12</span>
+            <h3>Annonces, choix et vidéos facultatives</h3>
+            <p>Goblo utilise Google Mobile Ads (AdMob). Une annonce interstitielle peut apparaître à la fin naturelle d’une manche, après l’enregistrement du gain normal, à partir de 80 secondes de jeu actif cumulé. Le jeu suit localement le temps et les actions entre les annonces. Il ne vous demande pas de cliquer pour continuer.</p>
+            <p>Les vidéos récompensées sont facultatives. Vous pouvez notamment choisir de doubler le gain de base proposé ou d’obtenir des pièces, un bonus ou un accès temporaire. Le jeu n’ajoute le bonus vidéo qu’après le signal de récompense du service. L’annulation ne retire pas le gain normal. Le jeu compte les bonus accordés, dans la limite de 15 par jour, dont 5 en boutique. Une vidéo volontaire ne remet pas à zéro le compteur des interstitiels.</p>
+            <p>Une fois le droit <strong>Sans interstitiels</strong> ou le pack reconnu sur l’appareil, Goblo ne présente plus d’annonces. Les bonus inclus restent accessibles sans vidéo dans les limites du jeu. Le formulaire de confidentialité et les services de la boutique peuvent encore communiquer avec Google.</p>
+            <p>Pour la diffusion, la mesure, la sécurité, la prévention de la fraude et, si elle est permise, la personnalisation, Google et les partenaires concernés peuvent traiter l’adresse IP, une zone approximative déduite de celle-ci, des identifiants d’appareil ou d’application, l’identifiant publicitaire Android s’il est disponible, les impressions, les interactions et des diagnostics de performance ou d’erreur. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=fr">Données du SDK Google Mobile Ads</a>.</p>
+            <p>Au démarrage, Google UMP vérifie les choix requis et peut présenter un formulaire selon votre région. Si les signaux nécessaires font défaut ou si le contrôle échoue, Goblo ne demande pas d’annonce. Vous pouvez revoir vos choix dans <strong>Réglages → Confidentialité → Choix publicitaires</strong> lorsque Google propose cette option. Vous pouvez aussi gérer l’identifiant publicitaire dans Android. Choisir une vidéo ne vaut pas accord pour personnaliser les annonces.</p>
+          </section>
+          <section class="card" id="play-fr">
+            <span aria-hidden="true" class="section-ref">04 / 12</span>
+            <h3>Boutique et restauration Google Play</h3>
+            <p>Goblo consulte Google Play pour connaître les produits et les offres disponibles et leurs prix dans votre devise. Si une offre n’est pas disponible ou change, l’achat avec l’ancien tarif est bloqué. La boutique propose des achats ponctuels, sans abonnement. Google Play traite votre commande et vos données de paiement. Goblo ne reçoit pas votre numéro de carte.</p>
+            <p>Le jeu reçoit notamment l’article, un jeton de transaction, l’état de l’achat et les éléments signés permettant de vérifier le reçu. Il contrôle ce reçu sur votre appareil, sauvegarde les droits obtenus et signale la livraison à Google Play. Une commande en attente ne donne pas encore accès à l’article. Un remboursement ou une révocation peut retirer un avantage.</p>
+            <p>Dans la boutique, vous pouvez restaurer les droits permanents avec le compte Google Play utilisé pour l’achat. Une connexion est nécessaire pour les vérifier à nouveau. La restauration ne restitue pas votre progression ni votre solde local de pièces. Le pack comprend un crédit unique de 450 pièces, suivi dans la sauvegarde locale.</p>
+          </section>
+          <section class="card" id="choices-fr">
+            <span aria-hidden="true" class="section-ref">05 / 12</span>
+            <h3>Statistiques et notifications</h3>
+            <p>Les statistiques de jeu sont désactivées par défaut. Avec votre accord, Google Analytics pour Firebase peut traiter un identifiant d’instance, la langue, le type d’appareil, les sessions et les événements de jeu, notamment écrans ouverts, scores, progression, équipement, boutique, achats, publicités et défis. Nous les utilisons pour repérer les difficultés et équilibrer le jeu. La collecte de l’identifiant publicitaire par Analytics est désactivée séparément d’AdMob.</p>
+            <p>Sur Android 13 et plus, le système peut vous demander au démarrage, après l’étape de confidentialité publicitaire, l’autorisation d’afficher des notifications. Si vous les acceptez, OneSignal et Firebase Cloud Messaging utilisent notamment des identifiants d’installation et d’abonnement, un jeton de notification, des informations techniques, les interactions avec l’application et les messages reçus ou ouverts. OneSignal peut également traiter des informations sur les achats intégrés selon les fonctions prises en charge. Ces données servent à gérer votre abonnement aux alertes et à envoyer et mesurer les nouvelles du jeu.</p>
+            <p>Modifiez ces choix dans <strong>Réglages → Données et alertes</strong>. Vous pouvez aussi bloquer les notifications dans Android. Leur refus et celui des statistiques n’empêchent pas de jouer. Désactiver les statistiques arrête les nouveaux événements du jeu et réinitialise localement Analytics. Désactiver les alertes dans le jeu demande la désinscription. Ces actions ne suppriment pas automatiquement les données déjà reçues par les services.</p>
+          </section>
+          <section class="card" id="share-fr">
+            <span aria-hidden="true" class="section-ref">06 / 12</span>
+            <h3>Partager un score et contacter le studio</h3>
+            <p>Si vous partagez un score, Android vous laisse choisir une application. Celle-ci reçoit un texte avec le nom du jeu, le monde et le score. Il peut aussi inclure une invitation et un lien lorsque la fiche Play est disponible dans le jeu. C’est vous qui décidez de l’envoi dans cette application. Pour débloquer le mode Rush, Goblo peut enregistrer localement qu’une application a été choisie. Il ne consulte pas vos contacts et ne vérifie ni l’envoi ni l’installation chez le destinataire.</p>
+            <p>Si vous nous écrivez, nous utilisons votre adresse de réponse, votre message et les informations que vous joignez pour traiter votre demande. N’envoyez aucun mot de passe, aucune clé ni aucun numéro de carte.</p>
+          </section>
+          <section class="card" id="grounds-fr">
+            <span aria-hidden="true" class="section-ref">07 / 12</span>
+            <h3>Pourquoi ces traitements sont permis</h3>
+            <p>Dans l’Espace économique européen, l’exécution du service demandé couvre les fonctions nécessaires à la partie, la sauvegarde, la livraison et la restauration des articles. Nos obligations légales peuvent imposer la conservation de justificatifs et le traitement des demandes liées à vos droits.</p>
+            <p>Le consentement fonde les statistiques facultatives, les alertes facultatives et les opérations publicitaires qui le nécessitent, notamment les accès au terminal non indispensables et la personnalisation. Vous pouvez le retirer pour l’avenir. Les écritures strictement nécessaires au service demandé, comme la sauvegarde de vos réglages, sont distinguées de ces opérations.</p>
+            <p>Nous pouvons nous appuyer sur notre intérêt légitime à protéger le jeu contre la fraude, à sécuriser les services, à répondre aux demandes courantes et à défendre nos droits, après prise en compte de vos intérêts. Ces motifs ne remplacent pas un consentement exigé par la loi.</p>
+          </section>
+          <section class="card" id="transfers-fr">
+            <span aria-hidden="true" class="section-ref">08 / 12</span>
+            <h3>Destinataires, transferts et sécurité</h3>
+            <p>Les destinataires dépendent des fonctions utilisées. Il s’agit du studio et de ses prestataires de support, de Google pour Play, AdMob, UMP et Firebase, de OneSignal pour les notifications et des partenaires publicitaires effectivement sollicités. L’application choisie pour le partage applique ses propres règles. Google peut agir pour ses propres finalités, notamment pour le compte Play, la facturation et la sécurité.</p>
+            <p>Des traitements peuvent avoir lieu hors de l’Espace économique européen, notamment aux États-Unis. Selon le destinataire et le service, les garanties peuvent reposer sur une décision d’adéquation applicable, notamment pour une entité américaine certifiée dans le cadre UE–États-Unis, ou sur les clauses contractuelles types de la Commission européenne et les mesures complémentaires nécessaires. Demandez les garanties applicables ou une copie à <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p>
+            <p>Le profil se trouve dans l’espace privé de l’application et la sauvegarde Android automatique est désactivée dans cette version. Les services Google et OneSignal documentent le chiffrement des transmissions de leurs SDK. Protégez aussi l’accès à votre téléphone et à votre compte Play.</p>
+          </section>
+          <section class="card" id="retention-fr">
+            <span aria-hidden="true" class="section-ref">09 / 12</span>
+            <h3>Combien de temps les données restent-elles ?</h3>
+            <p>Vos préférences et votre progression restent sur l’appareil jusqu’à leur remplacement, l’effacement des données ou la désinstallation. Les accès temporaires et les compteurs quotidiens peuvent expirer ou se renouveler avant cette date.</p>
+            <p>La durée des données individuelles de statistiques dépend des paramètres de la propriété Analytics. Google prévoit notamment des durées de 2 ou 14 mois pour les événements dans une propriété standard. Une nouvelle activité peut renouveler certains délais relatifs à l’utilisateur. Les rapports agrégés peuvent être conservés plus longtemps. <a href="https://support.google.com/analytics/answer/7667196?hl=fr">Règles Analytics</a>.</p>
+            <p>Pour ses journaux publicitaires, Google indique retirer une partie de l’adresse IP après 9 mois et les informations de cookies après 18 mois. Ces délais ne couvrent pas toutes les données. Les commandes et les données de compte Play relèvent des <a href="https://policies.google.com/technologies/retention?hl=fr">critères de conservation de Google</a>, notamment les obligations comptables et la lutte contre la fraude.</p>
+            <p>Pour les notifications, les délais de OneSignal dépendent du forfait et du canal. Le fournisseur indique 18 mois d’inactivité pour les profils de l’offre gratuite, et une conservation jusqu’à suppression pour les offres payantes. Les messages envoyés par API ou Journeys restent 30 jours et ceux du tableau de bord jusqu’à suppression manuelle. <a href="https://documentation.onesignal.com/docs/en/data-questions">Détail OneSignal</a>. Pour la messagerie, Firebase conserve l’identifiant d’installation jusqu’à la demande technique de suppression, puis annonce un délai maximal de 180 jours pour le retirer de ses systèmes actifs et de sauvegarde.</p>
+            <p>Le studio conserve les échanges de support le temps de résoudre votre demande. Les pièces nécessaires à une obligation légale ou à une contestation peuvent être conservées jusqu’à l’expiration de la durée applicable ou au règlement du litige.</p>
+          </section>
+          <section class="card" id="families-fr">
+            <span aria-hidden="true" class="section-ref">10 / 12</span>
+            <h3>Mineurs et familles</h3>
+            <p>Goblo ne demande pas votre date de naissance et ne vérifie pas l’âge à partir de la langue ou de l’autorisation des notifications. Le formulaire publicitaire de Google ne constitue pas un contrôle parental. Les règles d’âge applicables dépendent du pays et de la fonction choisie. Le jeu suspend les demandes d’annonces lorsque la configuration publicitaire signale un traitement réservé aux enfants ou aux adolescents. Ce signal ne vérifie pas l’âge du joueur.</p>
+            <p>Pour un service en ligne proposé directement à un mineur en France, les traitements fondés sur le consentement non contractuel d’un enfant de moins de 15 ans nécessitent l’accord conjoint de l’enfant et d’un titulaire de l’autorité parentale. Si vous êtes concerné, laissez les fonctions facultatives désactivées en l’absence de cet accord. Les parents peuvent nous écrire pour demander des informations ou l’effacement de données.</p>
+          </section>
+          <section class="card" id="rights-fr">
+            <span aria-hidden="true" class="section-ref">11 / 12</span>
+            <h3>Effacement et exercice de vos droits</h3>
+            <p>Il n’existe pas de compte personnel Goblo à fermer. Pour réinitialiser votre profil sur le téléphone, ouvrez <strong>Paramètres Android → Applications → Goblo → Stockage → Effacer les données</strong>. Les intitulés varient selon l’appareil. Cela peut effacer définitivement votre progression et ne supprime pas les données distantes ni les commandes de votre compte Google Play.</p>
+            <p>Écrivez à <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a> avec l’objet « Goblo – données personnelles ». Décrivez votre demande et, si utile, indiquez la version du jeu, le modèle du téléphone et une date approximative. Sans compte Goblo, ces éléments peuvent ne pas suffire à retrouver une installation. Nous ne demanderons que les précisions nécessaires à son identification ou à la vérification de votre identité. Un fournisseur responsable de ses propres traitements peut devoir être contacté séparément.</p>
+            <p>Selon le droit applicable, vous pouvez demander l’accès à vos données, leur rectification, leur effacement, la limitation du traitement et, dans les cas prévus, la portabilité. <strong>Vous pouvez vous opposer aux traitements fondés sur l’intérêt légitime pour des raisons tenant à votre situation, et à la prospection à tout moment.</strong> Le retrait d’un consentement ne remet pas en cause les traitements antérieurs licites.</p>
+            <p>Dans le cadre du RGPD, nous répondons en principe dans un délai d’un mois. En cas de complexité ou de demandes nombreuses, ce délai peut être prolongé de deux mois en vous prévenant dans le premier mois. Vous pouvez saisir votre autorité de contrôle, notamment la CNIL en France.</p>
+            <p><a href="https://www.cnil.fr/fr/plaintes">Contacter la CNIL</a></p>
+          </section>
+          <section class="card" id="web-fr">
+            <span aria-hidden="true" class="section-ref">12 / 12</span>
+            <h3>Consultation de cette page</h3>
+            <p>Cette page est hébergée sur GitHub Pages. GitHub enregistre notamment l’adresse IP des visiteurs pour la sécurité du service. Pour choisir la langue au premier affichage, cette page peut lire votre préférence déjà enregistrée par l’accueil du studio ou la langue de votre navigateur. Aucune balise publicitaire du studio n’est ajoutée à cette page de confidentialité. L’accueil du studio a ses propres paramètres de mesure.</p>
+            <p>Nous actualisons ce document si les pratiques de Goblo évoluent. La date affichée correspond à la dernière révision du texte.</p>
+            <p>En savoir plus · <a href="https://policies.google.com/privacy?hl=fr">Google</a> · <a href="https://firebase.google.com/support/privacy">Firebase</a> · <a href="https://onesignal.com/privacy">OneSignal</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a></p>
+          </section>
+        </article>
+        <article class="lang-section" lang="en" data-lang="en" id="privacy-en">
+          <header>
+            <h2>Privacy policy</h2>
+            <span class="pill">Goblo · Android</span>
+            <p>Last updated <time datetime="2026-12-31">December 31, 2026</time></p>
+            <p>The game saves your progress on your phone. You can play without a Goblo account and turn off analytics and alerts in settings.</p>
+            <nav class="quick" aria-label="Quick links">
+              <a href="#ads-en">Ads</a>
+              <a href="#choices-en">Analytics and alerts</a>
+              <a href="#rights-en">My rights and deletion</a>
+              <a href="#contact-en">Contact</a>
+            </nav>
+          </header>
+          <section class="card" id="contact-en">
+            <span aria-hidden="true" class="section-ref">01 / 12</span>
+            <h3>Who handles Goblo data?</h3>
+            <p>VBOLDStudio publishes Goblo for Android and is the controller for the processing it determines for the game. You can reach us at <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>. This policy covers <span class="mono">com.vboldstudio.goblo</span>, including test builds, and this information page.</p>
+            <p>You can play without a Goblo account. The game saves your progress on your device. Ads, Google Play services and, if enabled, analytics and notifications may exchange data with their providers.</p>
+          </section>
+          <section class="card" id="progress-en">
+            <span aria-hidden="true" class="section-ref">02 / 12</span>
+            <h3>Your progress on your phone</h3>
+            <p>Goblo stores your language, preferences, scores, coins, challenges, progress, colours, headwear, outfits and other appearance choices on your device. Your local profile also stores world access, purchased entitlements, ad and bonus counters, play times and your analytics and notification choices.</p>
+            <p>Before you start or replay a free round, Goblo checks whether Android reports a validated internet connection. This check is independent of ad consent and ad availability. If you lose your connection, you can finish the current round and keep your earnings. Offline play is available when the <strong>No interstitials</strong> entitlement or its bundle is already recorded on your device.</p>
+            <p>These records let you resume playing, enforce bonus limits and help prevent duplicate credits. The studio does not operate a Goblo account, cloud save or leaderboard server. Clearing local data may erase your progress.</p>
+          </section>
+          <section class="card" id="ads-en">
+            <span aria-hidden="true" class="section-ref">03 / 12</span>
+            <h3>Ads, choices and optional videos</h3>
+            <p>Goblo uses Google Mobile Ads (AdMob). An interstitial may appear at a natural end of a round after your normal earnings are saved, once you have accumulated at least 80 seconds of active play. The game tracks elapsed play and actions between ads locally. You never need to click an ad to continue.</p>
+            <p>Rewarded videos are optional. For example, you can choose to double the base reward shown or receive coins, a power-up or timed access. The game credits a video bonus only after the ad service confirms the reward. Cancelling leaves your normal earnings intact. Goblo counts bonuses granted, up to 15 per day including up to 5 in the shop. An optional video does not reset the interstitial timer.</p>
+            <p>Once the <strong>No interstitials</strong> entitlement or its bundle is recognised on your device, Goblo stops showing ads. Included bonuses remain available without video within game limits. The privacy form and store services may still communicate with Google.</p>
+            <p>Google and the relevant partners may process your IP address, approximate area inferred from it, device or app identifiers, Android advertising ID if available, impressions, interactions, and performance or error diagnostics. These support ad delivery and measurement, security, fraud prevention and, where permitted, personalisation. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data</a>.</p>
+            <p>At launch Google UMP checks which privacy choices are needed and may display a form depending on your region. If the necessary signals are missing or the check fails, Goblo does not request an ad. You can revisit your choices in <strong>Settings → Privacy → Ad choices</strong> when Google makes this option available. You can also manage your advertising ID in Android. Choosing a video does not give consent to personalised ads.</p>
+          </section>
+          <section class="card" id="play-en">
+            <span aria-hidden="true" class="section-ref">04 / 12</span>
+            <h3>Google Play purchases and restoration</h3>
+            <p>Goblo asks Google Play for available products, eligible offers and prices in your currency. An unavailable or changed offer blocks checkout at the old price. The shop offers one-time purchases without subscriptions. Google Play handles your order and payment information. Goblo does not receive your card number.</p>
+            <p>The game receives information such as the item, a transaction token, purchase status and signed receipt data. It verifies the receipt on your device, saves entitlements and acknowledges delivery to Google Play. Pending orders do not unlock an item. Refunds or revocations may remove an entitlement.</p>
+            <p>You can restore permanent entitlements in the shop using the Google Play account used for the purchase. Rechecking them requires an internet connection. Restoration does not recover your progress or local coin balance. The bundle includes a one-time grant of 450 coins tracked in the local save.</p>
+          </section>
+          <section class="card" id="choices-en">
+            <span aria-hidden="true" class="section-ref">05 / 12</span>
+            <h3>Analytics and notifications</h3>
+            <p>Gameplay analytics are off by default. If you agree, Google Analytics for Firebase may process an app instance identifier, language, device type, sessions and events such as screens opened, scores, progress, equipment, shop activity, purchases, ads and challenges. We use these to spot difficulties and balance the game. Advertising ID collection by Analytics is disabled separately from AdMob.</p>
+            <p>On Android 13 and later, after the ad privacy step at launch, Android may ask for permission to display notifications. If you opt in, OneSignal and Firebase Cloud Messaging use data such as installation and subscription identifiers, a push token, technical information, app interactions and message delivery or opens. OneSignal may also process in-app purchase information depending on the features supported. This helps manage your subscription and deliver and measure game updates.</p>
+            <p>Change these choices in <strong>Settings → Data and alerts</strong>. You can also block notifications in Android. You can play if you decline analytics or notifications. Turning analytics off stops new gameplay events and resets Analytics locally. Turning alerts off in the game requests unsubscription. These actions do not automatically erase data already received by the services.</p>
+          </section>
+          <section class="card" id="share-en">
+            <span aria-hidden="true" class="section-ref">06 / 12</span>
+            <h3>Sharing a score and getting support</h3>
+            <p>If you share a score, Android lets you pick an app. It receives text with the game name, world and score. This may also include an invitation and a link when the Play listing is available in the game. You decide whether to send it in that app. To unlock Rush, Goblo may record locally that you selected an app. It does not read your contacts or check whether you sent the message or the recipient installed the game.</p>
+            <p>If you write to us, we use your reply address, message and any information you attach to handle your request. Please do not send passwords, keys or card numbers.</p>
+          </section>
+          <section class="card" id="grounds-en">
+            <span aria-hidden="true" class="section-ref">07 / 12</span>
+            <h3>Legal grounds</h3>
+            <p>In the European Economic Area, performing the requested service covers the functions needed to play, save progress, deliver and restore items. Legal obligations may require us to keep evidence of transactions and handle requests about your rights.</p>
+            <p>We rely on consent for optional analytics, optional alerts and advertising operations that require it, including non-essential access to your device and personalization. You can withdraw consent for future processing. Storage strictly necessary to deliver a service you ask for, such as saving your settings, is treated separately.</p>
+            <p>We may rely on our legitimate interests in preventing fraud, securing the services, handling routine inquiries and defending our rights, after considering your interests. This does not replace consent where the law requires it.</p>
+          </section>
+          <section class="card" id="transfers-en">
+            <span aria-hidden="true" class="section-ref">08 / 12</span>
+            <h3>Recipients, international transfers and security</h3>
+            <p>Depending on the features you use, recipients include the studio and its support providers, Google for Play, AdMob, UMP and Firebase, OneSignal for notifications and the advertising partners actually involved. The app you choose for sharing has its own rules. Google may act for its own purposes, including managing your Play account, billing and security.</p>
+            <p>Processing may take place outside the European Economic Area, including in the United States. Depending on the recipient and service, safeguards may include an applicable adequacy decision, such as the EU–US Data Privacy Framework for a certified entity, or European Commission standard contractual clauses and any necessary supplementary measures. Ask about applicable safeguards or request a copy at <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>.</p>
+            <p>Your profile is stored in the app’s private space. Automatic Android backup is disabled in this build. Google and OneSignal document encryption in transit for their SDKs. Please also protect access to your device and Play account.</p>
+          </section>
+          <section class="card" id="retention-en">
+            <span aria-hidden="true" class="section-ref">09 / 12</span>
+            <h3>How long data is kept</h3>
+            <p>Preferences and progress stay on your device until overwritten, app data is cleared or the app is uninstalled. Timed access and daily counters can expire or reset earlier.</p>
+            <p>Individual analytics data is subject to the Analytics property settings. Google provides options including 2 or 14 months for events in a standard property. New activity may restart certain user retention periods. Aggregate reports may be kept longer. <a href="https://support.google.com/analytics/answer/7667196?hl=en">Analytics retention</a>.</p>
+            <p>Google says it removes part of the IP address after 9 months and cookie information after 18 months in its ad server logs. These periods do not apply to all data. Play account and order data are subject to <a href="https://policies.google.com/technologies/retention?hl=en">Google’s retention criteria</a>, including accounting and fraud prevention needs.</p>
+            <p>For notifications, OneSignal’s periods depend on the plan and channel. It states that user data on the free plan is kept for 18 months of inactivity, and on paid plans until deleted. API or Journeys messages are kept for 30 days and dashboard messages until manually deleted. <a href="https://documentation.onesignal.com/docs/en/data-questions">OneSignal details</a>. For messaging, Firebase keeps the installation identifier until a technical deletion request, then states it may take up to 180 days to remove it from live and backup systems.</p>
+            <p>The studio keeps support exchanges for the time needed to resolve your request. Records needed to meet a legal obligation or settle a dispute may be kept until the applicable period expires or the dispute is resolved.</p>
+          </section>
+          <section class="card" id="families-en">
+            <span aria-hidden="true" class="section-ref">10 / 12</span>
+            <h3>Minors and families</h3>
+            <p>Goblo does not ask for your date of birth or infer your age from your language or notification permission. Google’s advertising form is not a parental control. Age rules depend on the country and feature being used. The game withholds ad requests when the ad configuration indicates child or teen treatment. This signal does not verify a player’s age.</p>
+            <p>For online services offered directly to a minor in France, processing based on the non-contractual consent of a child under 15 requires the joint agreement of the child and a person with parental responsibility. If this applies to you, leave optional features disabled when you do not have that agreement. Parents can contact us to request information or deletion.</p>
+          </section>
+          <section class="card" id="rights-en">
+            <span aria-hidden="true" class="section-ref">11 / 12</span>
+            <h3>Deleting data and exercising your rights</h3>
+            <p>There is no personal Goblo account to close. To reset your profile, go to <strong>Android Settings → Apps → Goblo → Storage → Clear data</strong>. Labels vary by device. This may erase your progress permanently. It does not delete remote data or orders from your Google Play account.</p>
+            <p>Email <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a> with the subject “Goblo – personal data”. Describe your request and, if useful, include your game version, device model and approximate date. Without a Goblo account these details may not be enough to locate an installation. We will only ask for additional details needed to identify the records or verify your identity. You may need to contact a provider separately if it controls the relevant processing.</p>
+            <p>Subject to applicable law, you can request access, correction, erasure, restriction and, in qualifying cases, portability. <strong>You may object to processing based on legitimate interests for reasons relating to your circumstances, and to direct marketing at any time.</strong> Withdrawing consent does not affect the lawfulness of processing before withdrawal.</p>
+            <p>Under the GDPR we normally respond within one month. We may extend this by two months for complex or numerous requests, and will let you know in the first month. You can complain to your local data protection authority, including the CNIL in France.</p>
+            <p><a href="https://www.cnil.fr/en">French data protection authority (CNIL)</a></p>
+          </section>
+          <section class="card" id="web-en">
+            <span aria-hidden="true" class="section-ref">12 / 12</span>
+            <h3>Visiting this page</h3>
+            <p>This page is hosted on GitHub Pages. GitHub logs visitor IP addresses for security. To choose the initial language, this page may read a language preference previously saved by the studio homepage or use your browser language. The studio has added no advertising tag to this privacy page. The studio homepage has separate measurement settings.</p>
+            <p>We revise this document if Goblo’s practices change. The date shown is the most recent revision of the text.</p>
+            <p>More information · <a href="https://policies.google.com/privacy?hl=en">Google</a> · <a href="https://firebase.google.com/support/privacy">Firebase</a> · <a href="https://onesignal.com/privacy">OneSignal</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a></p>
+          </section>
+        </article>
+      </section>
+      <footer class="footer">
+        <div style="display:flex;align-items:center;gap:12px"><img src="assets/logos/goblo-illustration.webp" width="64" height="64" alt="" loading="lazy" style="border-radius:14px" /><span>© 2026 <strong>VBoldStudio</strong></span></div>
+        <a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a>
+        <a href="#privacy">↑ <span lang="fr">Confidentialité</span> / <span lang="en">Privacy</span></a>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+      const flags = document.querySelectorAll(".lang-btn");
+      const sections = document.querySelectorAll(".lang-section");
+      const valid = val => val === "en" || val === "fr";
+      const anchorLang = () => {
+        const node = document.getElementById(location.hash.slice(1));
+        return node?.closest("article[lang]")?.lang;
+      };
+      function apply(lang){
+        document.documentElement.lang = lang;
+        sections.forEach(section => section.classList.toggle("active",section.lang === lang));
+        flags.forEach(button => {
+          const active = button.dataset.lang === lang;
+          button.classList.toggle("active",active);
+          button.setAttribute("aria-pressed",String(active));
+        });
+        document.querySelector(".lang-switcher").setAttribute("aria-label",lang==="fr"?"Choix de langue":"Language");
+        document.querySelectorAll(".nav-left a").forEach(a => a.setAttribute("aria-label",lang==="fr"?"Accueil VBoldStudio":"VBoldStudio home"));
+        document.title = "Goblo — " + (lang === "fr" ? "Politique de confidentialité" : "Privacy policy") + " — VBoldStudio";
+      }
+      const query = new URLSearchParams(location.search).get("lang");
+      let saved;
+      try { saved = localStorage.getItem("vboldstudio_lang"); } catch (_) {}
+      const initial = [anchorLang(),query,saved].find(valid);
+      apply(initial || ((navigator.language || "").toLowerCase().startsWith("fr") ? "fr" : "en"));
+      flags.forEach(button => button.addEventListener("click", () => {
+        const lang = button.dataset.lang;
+        const privacy = document.getElementById("privacy");
+        const visible = privacy.getBoundingClientRect().top <= 114;
+        const here = [...document.querySelectorAll("article.active .card")].filter(el=>el.getBoundingClientRect().top<=112).pop();
+        const target = here ? here.id.replace(/-(fr|en)$/, "-" + lang) : "privacy";
+        apply(lang);
+        const hash = visible ? "#" + target : "";
+        try { history.replaceState(null,"",location.pathname + "?lang=" + lang + hash); } catch (_) {}
+        if(visible) document.getElementById(target).scrollIntoView();
+      }));
+      window.addEventListener("hashchange", () => {
+        if(valid(anchorLang())){
+          apply(anchorLang());
+          document.getElementById(location.hash.slice(1)).scrollIntoView();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
