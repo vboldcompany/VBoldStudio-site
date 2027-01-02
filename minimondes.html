@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>MiniMondes — Privacy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <style>
+
+
+    :root{
+      --bg-1:#090b16;
+      --bg-2:#12182c;
+      --bg-3:#2c1845;
+      --bg-4:#5b224c;
+
+      --text:#f8f9ff;
+      --muted:rgba(255,255,255,0.74);
+      --line:rgba(255,255,255,0.10);
+
+      --doc-bg:#ffffff;
+      --doc-ink:#1b1f24;
+      --doc-muted:#5b6470;
+      --doc-line:#e6e9ef;
+      --doc-card:#f6f8fb;
+      --brand:#2f7cf6;
+
+      --card-shadow:0 18px 50px rgba(0,0,0,0.32);
+      --doc-shadow:0 26px 70px rgba(0,0,0,0.28);
+
+      --radius-xl:30px;
+      --radius-lg:24px;
+      --radius-md:18px;
+
+      --max-width:1160px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    html,body{margin:0;padding:0}
+    body{
+      font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 10% 15%, rgba(88,130,255,0.22), transparent 24%),
+        radial-gradient(circle at 85% 20%, rgba(255,90,180,0.16), transparent 22%),
+        radial-gradient(circle at 50% 85%, rgba(0,220,255,0.09), transparent 24%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2) 38%, var(--bg-3) 68%, var(--bg-4));
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      opacity:0.16;
+      background:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size:38px 38px;
+      mask-image:linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.08));
+    }
+
+    a{color:inherit;text-decoration:none}
+    .container{width:min(var(--max-width), calc(100% - 32px)); margin:0 auto}
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:30;
+      background:rgba(8,10,20,0.34);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(255,255,255,0.06);
+    }
+
+    .nav{
+      min-height:76px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:nowrap;
+    }
+
+    .nav-left{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .nav-right{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      margin-left:auto;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .back-home{
+      width:46px;
+      height:46px;
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid rgba(255,255,255,0.14);
+      background:linear-gradient(135deg, rgba(255,255,255,0.20), rgba(255,255,255,0.06));
+      box-shadow:0 10px 28px rgba(0,0,0,0.22);
+      color:#fff;
+      flex:0 0 46px;
+      transition:0.22s ease;
+    }
+
+    .back-home:hover{
+      transform:translateY(-2px);
+      background:linear-gradient(135deg, rgba(255,255,255,0.26), rgba(255,255,255,0.10));
+    }
+
+    .back-home svg{
+      width:20px;
+      height:20px;
+      display:block;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      min-width:0;
+    }
+
+    .brand-mark{
+      width:46px;
+      height:46px;
+      border-radius:15px;
+      display:grid;
+      place-items:center;
+      border:1px solid rgba(255,255,255,0.14);
+      background:linear-gradient(135deg, rgba(255,255,255,0.20), rgba(255,255,255,0.06));
+      box-shadow:0 10px 28px rgba(0,0,0,0.22);
+      overflow:hidden;
+      flex:0 0 46px;
+    }
+
+    .brand-mark img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .brand-text strong{
+      display:block;
+      font-size:1.06rem;
+      letter-spacing:0.4px;
+    }
+
+    main{padding:0 0 48px}
+
+    .hero{
+      padding:56px 0 18px;
+    }
+
+    .hero-card{
+      padding:34px;
+      border-radius:30px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+
+    .app-top{
+      display:grid;
+      grid-template-columns:160px 1fr;
+      gap:28px;
+      align-items:center;
+    }
+
+    .app-logo-shell{
+      width:160px;
+      aspect-ratio:1/1;
+      border-radius:32px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.14);
+      background:linear-gradient(145deg, rgba(255,255,255,0.14), rgba(255,255,255,0.05));
+      box-shadow:inset 0 1px 0 rgba(255,255,255,0.08), 0 14px 34px rgba(0,0,0,0.18);
+    }
+
+    .app-logo-shell img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .app-kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.10);
+      border:1px solid rgba(255,255,255,0.12);
+      color:rgba(255,255,255,0.84);
+      font-size:0.88rem;
+      margin-bottom:12px;
+    }
+
+    .hero-title{
+      margin:0 0 12px;
+      font-size:clamp(2.2rem, 5vw, 4rem);
+      line-height:0.95;
+      letter-spacing:-1.4px;
+      text-shadow:0 10px 30px rgba(0,0,0,0.35);
+    }
+
+    .hero-desc{
+      margin:0;
+      max-width:760px;
+      color:var(--muted);
+      font-size:1.04rem;
+      line-height:1.75;
+    }
+
+    .hero-lang{
+      display:none;
+    }
+
+    .app-kicker,
+    .shots-note,
+    .shot-placeholder{
+      display:none !important;
+    }
+
+    .shots{
+      padding:10px 0 0;
+    }
+
+    .shots-head{
+      margin:0 0 14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    .shots-title{
+      margin:0;
+      font-size:1.32rem;
+      letter-spacing:-0.4px;
+    }
+
+    .shots-note{
+      color:var(--muted);
+      font-size:0.94rem;
+    }
+
+    .shots-grid{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:18px;
+    }
+
+    .shot-card{
+      padding:14px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+    }
+
+    .shot-frame{
+      position:relative;
+      aspect-ratio:10/18;
+      border-radius:20px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.12);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.16), transparent 24%),
+        linear-gradient(160deg, rgba(255,255,255,0.10), rgba(255,255,255,0.03));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .shot-frame img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .shot-placeholder{
+      position:absolute;
+      inset:0;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:18px;
+      text-align:center;
+      color:rgba(255,255,255,0.84);
+    }
+
+    .shot-placeholder strong{
+      font-size:1.02rem;
+      letter-spacing:0.2px;
+    }
+
+    .shot-placeholder span{
+      font-size:0.86rem;
+      color:rgba(255,255,255,0.64);
+      line-height:1.5;
+    }
+
+    .shot-meta{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-top:12px;
+      color:rgba(255,255,255,0.78);
+      font-size:0.88rem;
+    }
+
+    .shot-badge{
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.10);
+      font-size:0.78rem;
+      letter-spacing:0.2px;
+    }
+
+    .policy-shell{
+      margin-top:26px;
+      padding:0;
+      background:transparent;
+      color:var(--text);
+      border-radius:0;
+      box-shadow:none;
+    }
+
+    .langbar{
+      display:none;
+    }
+
+    .chips,.lang-switcher{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      align-items:center;
+    }
+
+    .chip,.lang-btn{
+      width:46px;
+      height:40px;
+      border:none;
+      border-radius:12px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.10);
+      color:#fff;
+      cursor:pointer;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      transition:0.22s ease;
+      box-shadow:0 8px 22px rgba(0,0,0,0.18);
+      padding:0;
+      font-size:14px;
+      font-family:inherit;
+    }
+
+    .chip:hover,.lang-btn:hover{
+      transform:translateY(-2px);
+      background:rgba(255,255,255,0.13);
+      border-color:rgba(255,255,255,0.18);
+    }
+
+    .chip[aria-pressed="true"], .lang-btn.active{
+      background:rgba(255,255,255,0.18);
+      border-color:rgba(255,255,255,0.28);
+    }
+
+    .flag,.flagSvg{
+      width:22px;
+      height:22px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:999px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.10);
+      background:#fff;
+      flex:0 0 22px;
+    }
+
+    .flag svg, .flagSvg svg, .lang-btn svg{
+      width:100%;
+      height:100%;
+      display:block;
+    }
+
+    .lang-btn svg{
+      width:24px;
+      height:18px;
+      display:block;
+      border-radius:3px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.25);
+    }
+
+    .mono{
+      font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      background:rgba(255,255,255,0.10);
+      color:#f8f9ff;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,0.12);
+      font-size:12px;
+    }
+
+    .grid,.split{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .lang-section > header{
+      padding:24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+      margin-bottom:18px;
+    }
+
+    .split > section{
+      padding:24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+
+    h1,h2,h3{color:var(--text)}
+    h1{margin:0 0 8px;font-size:28px}
+    h2{margin:0 0 12px;font-size:20px}
+    p,li{line-height:1.7;color:var(--muted)}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+    .card{
+      background:rgba(255,255,255,0.07);
+      color:var(--text);
+      border:1px solid rgba(255,255,255,0.10);
+      border-radius:24px;
+      padding:24px;
+      margin:0 0 18px;
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+    .mail,a.mail{
+      color:#cfe0ff;
+    }
+    .footer{
+      color:rgba(255,255,255,0.64);
+      font-size:13px;
+      margin-top:18px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px 24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.10);
+      box-shadow:var(--card-shadow);
+      backdrop-filter:blur(10px);
+    }
+
+    hr{
+      display:none;
+    }
+
+    .lang-section{display:none}
+    .lang-section.active{display:block}
+    .hero-lang.active{display:block}
+
+    @media (max-width:1024px){
+      .shots-grid{grid-template-columns:1fr 1fr}
+    }
+
+    @media (max-width:860px){
+      .grid,.split{grid-template-columns:1fr}
+      .app-top{grid-template-columns:1fr; text-align:center}
+      .app-logo-shell{margin:0 auto}
+      .hero-desc{margin:0 auto}
+    }
+
+    @media (max-width:640px){
+      .container{width:min(var(--max-width), calc(100% - 20px))}
+      .nav{min-height:auto;padding:14px 0}
+      .hero{padding:38px 0 10px}
+      .hero-card{padding:22px}
+      .policy-shell{padding:0}
+      .shots-grid{grid-template-columns:1fr}
+    }
+
+
+
+    /* Uniform language control: ten flags on desktop, two rows of five on mobile. */
+    .nav{flex-wrap:wrap}
+    .nav-right{min-width:0}
+    .lang-switcher{display:grid;grid-template-columns:repeat(10,46px);gap:8px;max-width:100%;justify-content:end}
+    .lang-btn{width:46px;height:40px;flex-shrink:0}
+    @media(max-width:860px){.lang-switcher{grid-template-columns:repeat(5,46px)}}
+    @media(max-width:640px){.nav-right{width:100%;margin-left:0;justify-content:flex-start}.lang-switcher{justify-content:start}.site-header{position:relative}}
+
+    /* Shared privacy page geometry and anchors. */
+    .policy-shell{width:100%;max-width:none;overflow-wrap:anywhere}
+    .policy-shell .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+    .policy-shell .grid>section{min-width:0}
+    .policy-item{padding:0;margin:0 0 24px;background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none}
+    .policy-item>h2{font-size:20px;margin:0 0 12px;line-height:1.35}
+    .section-ref{display:block;color:var(--muted);font-size:12px;margin:0 0 4px;line-height:1.4;font-variant-numeric:tabular-nums}
+    #privacy,.policy-shell [id]{scroll-margin-top:96px}
+    .policy-shell a{text-decoration:underline;text-underline-offset:.18em}
+    .policy-shell a:focus-visible,.lang-btn:focus-visible{outline:2px solid #cfe0ff;outline-offset:3px}
+    .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .quick a,.cta{display:inline-flex;align-items:center;font-size:.95rem;font-weight:650;line-height:1.35;padding:9px 14px;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:rgba(255,255,255,.08);text-decoration:none;color:var(--text)}
+    .quick a:hover,.cta:hover{background:rgba(255,255,255,.15)}
+    .cta{margin-top:12px}
+    .shot-card{margin:0}
+    .fallback{margin:10px auto;text-align:center}
+    @media(max-width:860px){.policy-shell .grid{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:640px){#privacy,.policy-shell [id]{scroll-margin-top:16px}.quick a{padding:8px 11px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+<noscript><style>.lang-section{display:block !important}.lang-switcher{display:none!important}</style></noscript>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <div class="nav-left">
+        <a href="index.html" class="back-home" aria-label="Retour à l'accueil">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <a href="index.html" class="brand" aria-label="Retour à l'accueil VBoldStudio">
+          <div class="brand-mark">
+            <img src="assets/logos/vboldstudio-logo.png" alt="Logo VBoldStudio" />
+          </div>
+          <div class="brand-text">
+            <strong>VBoldStudio</strong>
+          </div>
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <div class="lang-switcher" id="langChips" aria-label="Choix de langue">
+            <button class="lang-btn active" type="button" data-lang="en" aria-label="English (US)" title="English (US)" aria-pressed="true"><svg viewbox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#B22234"></rect><g fill="#FFFFFF"><rect y="2.307" width="60" height="2.307"></rect><rect y="6.923" width="60" height="2.307"></rect><rect y="11.538" width="60" height="2.307"></rect><rect y="16.153" width="60" height="2.307"></rect><rect y="20.769" width="60" height="2.307"></rect><rect y="25.384" width="60" height="2.307"></rect></g><rect width="24" height="16.154" fill="#3C3B6E"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="fr" aria-label="Français" title="Français" aria-pressed="false"><svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#0055A4"></rect><rect width="1" height="2" x="1" fill="#FFFFFF"></rect><rect width="1" height="2" x="2" fill="#EF4135"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="de" aria-label="Deutsch" title="Deutsch" aria-pressed="false"><svg viewbox="0 0 5 3" xmlns="http://www.w3.org/2000/svg"><rect width="5" height="1" fill="#000000"></rect><rect width="5" height="1" y="1" fill="#DD0000"></rect><rect width="5" height="1" y="2" fill="#FFCE00"></rect></svg></button>
+            <button class="lang-btn" data-lang="es" aria-label="Español" title="Español" type="button" aria-pressed="false">
+          <svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="3" height="2" fill="#AA151B"></rect>
+            <rect y="0.5" width="3" height="1" fill="#F1BF00"></rect>
+          </svg>
+        </button>
+            <button class="lang-btn" type="button" data-lang="it" aria-label="Italiano" title="Italiano" aria-pressed="false"><svg viewbox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" x="0" fill="#009246"></rect><rect width="1" height="2" x="1" fill="#FFFFFF"></rect><rect width="1" height="2" x="2" fill="#CE2B37"></rect></svg></button>
+            <button class="lang-btn" type="button" data-lang="pt-PT" aria-label="Português (Portugal)" title="Português (Portugal)" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="10" height="24" fill="#166534"></rect><rect width="14" height="24" x="10" fill="#dc2626"></rect><circle cx="10" cy="12" r="4.2" fill="#f59e0b" opacity=".95"></circle><circle cx="10" cy="12" r="2.2" fill="#ffffff" opacity=".95"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#16a34a"></rect><path d="M12 4 L20 12 L12 20 L4 12 Z" fill="#f59e0b"></path><circle cx="12" cy="12" r="4.2" fill="#1e3a8a"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="ko" aria-label="한국어" title="한국어" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"></rect><path d="M12 7.2a4.8 4.8 0 0 1 4.2 2.4c-1.2 1.4-2.7 2.1-4.2 2.1s-3-.7-4.2-2.1A4.8 4.8 0 0 1 12 7.2Z" fill="#dc2626"></path><path d="M12 16.8a4.8 4.8 0 0 1-4.2-2.4c1.2-1.4 2.7-2.1 4.2-2.1s3 0.7 4.2 2.1A4.8 4.8 0 0 1 12 16.8Z" fill="#2563eb"></path></svg></button>
+            <button class="lang-btn" type="button" data-lang="ja" aria-label="日本語" title="日本語" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" fill="#ffffff"></rect><circle cx="12" cy="12" r="5.2" fill="#dc2626"></circle></svg></button>
+            <button class="lang-btn" type="button" data-lang="id" aria-label="Bahasa Indonesia" title="Bahasa Indonesia" aria-pressed="false"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="12" fill="#dc2626"></rect><rect width="24" height="12" y="12" fill="#ffffff"></rect></svg></button>
+          </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="app-top">
+            <div class="app-logo-shell">
+              <img src="assets/logos/minimondes-icone.png" alt="Logo MiniMondes" />
+            </div>
+
+            <div>
+              <h1 class="hero-title">MiniMondes</h1>
+              <div class="hero-lang lang-section active" data-lang="en" lang="en"><p class="hero-desc">Discover animals and playful puzzles for young children.</p><p class="hero-desc">Five zoo animals and eight activities are free. The first confirmed purchase unlocks all sixteen zoo animals and eleven activities. Eight additional worlds can be purchased individually or with the all-worlds pass; purchases require a parental calculation.</p></div>
+<div class="hero-lang lang-section" data-lang="fr" lang="fr"><p class="hero-desc">Découvre les animaux et des puzzles ludiques pour les jeunes enfants.</p><p class="hero-desc">Cinq animaux du zoo et huit activités sont gratuits. Le premier achat confirmé débloque les seize animaux du zoo et onze activités. Huit univers supplémentaires peuvent être achetés séparément ou avec le pass intégral ; les achats sont protégés par un calcul parental.</p></div>
+<div class="hero-lang lang-section" data-lang="de" lang="de"><p class="hero-desc">Entdecke Tiere und spielerische Rätsel für kleine Kinder.</p><p class="hero-desc">Fünf Zootiere und acht Aktivitäten sind kostenlos. Der erste bestätigte Kauf schaltet sechzehn Zootiere und elf Aktivitäten frei. Acht zusätzliche Welten sind einzeln oder mit dem Gesamtpass erhältlich; Käufe erfordern eine Rechenaufgabe für Eltern.</p></div>
+<div class="hero-lang lang-section" data-lang="es" lang="es"><p class="hero-desc">Descubre animales y puzles divertidos para los más pequeños.</p><p class="hero-desc">Cinco animales del zoo y ocho actividades son gratuitos. La primera compra confirmada desbloquea los dieciséis animales y once actividades. Se pueden comprar ocho mundos adicionales por separado o con el pase completo; las compras requieren un cálculo parental.</p></div>
+<div class="hero-lang lang-section" data-lang="it" lang="it"><p class="hero-desc">Scopri animali e rompicapi divertenti per i più piccoli.</p><p class="hero-desc">Cinque animali dello zoo e otto attività sono gratuiti. Il primo acquisto confermato sblocca sedici animali e undici attività. Otto mondi aggiuntivi si possono acquistare singolarmente o con il pass completo; gli acquisti richiedono un calcolo per i genitori.</p></div>
+<div class="hero-lang lang-section" data-lang="pt-PT" lang="pt-PT"><p class="hero-desc">Descobre animais e puzzles divertidos para os mais pequenos.</p><p class="hero-desc">Cinco animais do zoo e oito atividades são gratuitos. A primeira compra confirmada desbloqueia dezasseis animais e onze atividades. Oito universos adicionais podem ser adquiridos individualmente ou com o passe completo; as compras exigem um cálculo parental.</p></div>
+<div class="hero-lang lang-section" data-lang="pt-BR" lang="pt-BR"><p class="hero-desc">Descubra animais e quebra-cabeças divertidos para crianças pequenas.</p><p class="hero-desc">Cinco animais do zoológico e oito atividades são gratuitos. A primeira compra confirmada desbloqueia dezesseis animais e onze atividades. Oito mundos adicionais podem ser comprados separadamente ou com o passe completo; as compras exigem um cálculo para os responsáveis.</p></div>
+<div class="hero-lang lang-section" data-lang="ko" lang="ko"><p class="hero-desc">어린이를 위한 재미있는 동물 퍼즐을 만나 보세요.</p><p class="hero-desc">동물원 동물 5종과 활동 8종은 무료입니다. 첫 구매가 확인되면 동물원 동물 16종과 활동 11종이 열립니다. 추가 세계 8개는 개별 또는 전체 패스로 구매할 수 있으며, 구매에는 보호자용 계산 문제가 필요합니다.</p></div>
+<div class="hero-lang lang-section" data-lang="ja" lang="ja"><p class="hero-desc">小さなお子さまのための動物と楽しいパズル。</p><p class="hero-desc">動物園の5種類の動物と8種類のアクティビティは無料です。最初の購入が確認されると動物園の16種類の動物と11種類のアクティビティが解除されます。追加の8つの世界は個別または全世界パスで購入でき、購入には保護者向けの計算問題が必要です。</p></div>
+<div class="hero-lang lang-section" data-lang="id" lang="id"><p class="hero-desc">Temukan hewan dan teka-teki seru untuk anak kecil.</p><p class="hero-desc">Lima hewan kebun binatang dan delapan aktivitas gratis. Pembelian pertama yang terkonfirmasi membuka enam belas hewan dan sebelas aktivitas. Delapan dunia tambahan bisa dibeli satu per satu atau dengan pas semua dunia; pembelian memerlukan soal hitung orang tua.</p></div>
+
+</div></div></div></div></section>
+<div class="container"><section class="policy-shell" id="privacy">
+<section class="lang-section active" data-lang="en" id="lang-en" lang="en"><header><h1>MiniMondes - Privacy Policy</h1><p class="subtitle">Last updated: <span class="date-en">2027-01-01</span> - Publisher: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Children and local storage</h2><p>MiniMondes is a children&#x27;s game published by VBoldStudio. No MiniMondes account, name or email is requested. Language and sound settings, completed levels and rewards are stored on the device until cleared in Android settings or otherwise removed.</p><h2>2) Purchases and gift codes</h2><p>Google Play manages payments, gift codes and refunds. Through Google Play Billing the game checks purchased or gifted entitlements and receives product, transaction status and purchase token information needed to unlock and confirm purchases. It receives no payment card details. Restore purchases through Parents → Restore purchases with the same Google Play account.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a></p></section><section><h2>3) Advertising and analytics</h2><p>No advertising or audience analytics service is included. Google Play may process technical and transaction data under its own privacy policy.</p><h2>4) Privacy rights and contact</h2><p>Parents or guardians can contact VBoldStudio for access, correction, erasure or other applicable privacy rights. Where applicable, they may complain to the competent data protection authority.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="fr" id="lang-fr" lang="fr"><header><h1>MiniMondes - Politique de confidentialité</h1><p class="subtitle">Dernière mise à jour: <span class="date-fr">2027-01-01</span> - Éditeur: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Enfants et stockage local</h2><p>MiniMondes est un jeu pour enfants édité par VBoldStudio. Aucun compte MiniMondes, nom ou e-mail n’est demandé. Les réglages de langue et de son, les niveaux réussis et les récompenses restent enregistrés sur l’appareil jusqu’à l’effacement des données dans les réglages Android ou leur suppression.</p><h2>2) Achats et codes cadeaux</h2><p>Google Play gère les paiements, codes cadeaux et remboursements. Via Google Play Billing, le jeu vérifie les droits achetés ou offerts et reçoit les informations de produit, d’état de transaction et de jeton d’achat nécessaires au déblocage et à la confirmation. Il ne reçoit pas les coordonnées de carte bancaire. Restaurer les achats dans Parents → Restaurer les achats avec le même compte Google Play.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de confidentialité Google</a></p></section><section><h2>3) Publicité et mesure d’audience</h2><p>Le jeu ne comporte ni publicité ni service de mesure d’audience. Google Play peut traiter des données techniques et de transaction selon sa propre politique de confidentialité.</p><h2>4) Droits et contact</h2><p>Les parents ou représentants légaux peuvent contacter VBoldStudio pour exercer les droits d’accès, de rectification, d’effacement ou autres droits applicables. Vous pouvez aussi saisir l’autorité de protection des données compétente (en France, la <a class="mail" href="https://www.cnil.fr/">CNIL</a>).</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="de" id="lang-de" lang="de"><header><h1>MiniMondes - Datenschutzerklärung</h1><p class="subtitle">Letzte Aktualisierung: <span class="date-de">2027-01-01</span> - Herausgeber: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Kinder und lokale Speicherung</h2><p>MiniMondes ist ein Kinderspiel von VBoldStudio. Es verlangt kein MiniMondes-Konto, keinen Namen und keine E-Mail-Adresse. Sprache, Ton, abgeschlossene Level und Belohnungen bleiben auf dem Gerät gespeichert, bis die Daten in den Android-Einstellungen oder anderweitig gelöscht werden.</p><h2>2) Käufe und Geschenkcodes</h2><p>Google Play verwaltet Zahlungen, Geschenkcodes und Erstattungen. Über Google Play Billing prüft das Spiel die Kauf- oder Geschenkberechtigungen und erhält Produkt-, Transaktionsstatus- und Kauftokeninformationen zur Freischaltung und Bestätigung. Es erhält keine Kartenzahlungsdaten. Käufe lassen sich unter Eltern → Käufe wiederherstellen mit demselben Google-Play-Konto wiederherstellen.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerklärung</a></p></section><section><h2>3) Werbung und Analyse</h2><p>Keine Werbung und kein Publikumsanalysedienst sind enthalten. Google Play kann technische und Transaktionsdaten nach seiner eigenen Datenschutzrichtlinie verarbeiten.</p><h2>4) Rechte und Kontakt</h2><p>Eltern oder Erziehungsberechtigte können VBoldStudio zur Ausübung von Auskunfts-, Berichtigungs-, Löschungs- oder sonstigen anwendbaren Rechten kontaktieren. Gegebenenfalls können sie sich bei der zuständigen Datenschutzbehörde beschweren.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="es" id="lang-es" lang="es"><header><h1>MiniMondes - Política de privacidad</h1><p class="subtitle">Última actualización: <span class="date-es">2027-01-01</span> - Editor: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Niños y almacenamiento local</h2><p>MiniMondes es un juego infantil de VBoldStudio. No solicita cuenta de MiniMondes, nombre ni correo electrónico. El idioma, el sonido, los niveles superados y las recompensas se guardan en el dispositivo hasta que se borren los datos en los ajustes de Android o de otro modo.</p><h2>2) Compras y códigos regalo</h2><p>Google Play gestiona pagos, códigos regalo y reembolsos. Mediante Google Play Billing, el juego comprueba los derechos comprados o regalados y recibe datos del producto, estado de transacción y token de compra necesarios para desbloquear y confirmar compras. No recibe datos de tarjetas de pago. Las compras se restauran en Padres → Restaurar compras con la misma cuenta de Google Play.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacidad de Google</a></p></section><section><h2>3) Publicidad y analítica</h2><p>El juego no contiene publicidad ni servicios de medición de audiencia. Google Play puede tratar datos técnicos y de transacciones según su propia política de privacidad.</p><h2>4) Derechos y contacto</h2><p>Los padres o tutores pueden contactar con VBoldStudio para ejercer derechos de acceso, rectificación, supresión u otros aplicables. Cuando corresponda, pueden reclamar ante la autoridad de protección de datos competente.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="it" id="lang-it" lang="it"><header><h1>MiniMondes - Informativa sulla privacy</h1><p class="subtitle">Ultimo aggiornamento: <span class="date-it">2027-01-01</span> - Editore: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Bambini e memorizzazione locale</h2><p>MiniMondes è un gioco per bambini di VBoldStudio. Non richiede account MiniMondes, nome o e-mail. Lingua, audio, livelli completati e ricompense sono salvati sul dispositivo fino alla cancellazione dei dati dalle impostazioni Android o alla loro rimozione.</p><h2>2) Acquisti e codici regalo</h2><p>Google Play gestisce pagamenti, codici regalo e rimborsi. Tramite Google Play Billing, il gioco verifica i diritti acquistati o ricevuti e riceve dati del prodotto, stato della transazione e token d’acquisto necessari per sbloccare e confermare acquisti. Non riceve dati delle carte di pagamento. Ripristinare gli acquisti in Genitori → Ripristina acquisti con lo stesso account Google Play.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Google</a></p></section><section><h2>3) Pubblicità e analisi</h2><p>Non contiene pubblicità né servizi di misurazione del pubblico. Google Play può trattare dati tecnici e delle transazioni secondo la propria informativa.</p><h2>4) Diritti e contatti</h2><p>Genitori o tutori possono contattare VBoldStudio per esercitare i diritti di accesso, rettifica, cancellazione e altri applicabili. Se applicabile, possono presentare un reclamo all’autorità competente per la protezione dei dati.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="pt-PT" id="lang-pt-PT" lang="pt-PT"><header><h1>MiniMondes - Política de privacidade</h1><p class="subtitle">Última atualização: <span class="date-pt-PT">2027-01-01</span> - Editor: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Crianças e armazenamento local</h2><p>MiniMondes é um jogo infantil da VBoldStudio. Não solicita conta MiniMondes, nome ou e-mail. Idioma, som, níveis concluídos e recompensas são guardados no dispositivo até à eliminação dos dados nas definições Android ou de outra forma.</p><h2>2) Compras e códigos de oferta</h2><p>O Google Play gere pagamentos, códigos de oferta e reembolsos. Através do Google Play Billing, o jogo verifica direitos comprados ou oferecidos e recebe dados do produto, estado da transação e token de compra necessários para desbloquear e confirmar compras. Não recebe dados de cartões de pagamento. Restaurar compras em Pais → Restaurar compras com a mesma conta Google Play.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacidade Google</a></p></section><section><h2>3) Publicidade e análise</h2><p>Não contém publicidade nem serviços de medição de audiência. O Google Play pode tratar dados técnicos e de transações segundo a sua própria política.</p><h2>4) Direitos e contacto</h2><p>Os pais ou representantes legais podem contactar a VBoldStudio para exercer direitos de acesso, retificação, apagamento ou outros aplicáveis. Quando aplicável, podem reclamar junto da autoridade de proteção de dados competente.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="pt-BR" id="lang-pt-BR" lang="pt-BR"><header><h1>MiniMondes - Política de privacidade</h1><p class="subtitle">Última atualização: <span class="date-pt-BR">2027-01-01</span> - Editora: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Crianças e armazenamento local</h2><p>MiniMondes é um jogo infantil da VBoldStudio. Não solicita conta MiniMondes, nome ou e-mail. Idioma, som, fases concluídas e recompensas são salvos no dispositivo até que os dados sejam apagados nas configurações do Android ou removidos de outra forma.</p><h2>2) Compras e códigos de presente</h2><p>O Google Play gerencia pagamentos, códigos de presente e reembolsos. Por meio do Google Play Billing, o jogo verifica direitos comprados ou recebidos e recebe dados do produto, estado da transação e token de compra necessários para desbloquear e confirmar compras. Não recebe dados de cartões de pagamento. Restaure compras em Pais → Restaurar compras com a mesma conta do Google Play.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacidade Google</a></p></section><section><h2>3) Publicidade e análise</h2><p>Não contém publicidade nem serviços de medição de audiência. O Google Play pode tratar dados técnicos e de transações segundo sua própria política.</p><h2>4) Direitos e contato</h2><p>Pais ou responsáveis legais podem contatar a VBoldStudio para exercer direitos de acesso, correção, exclusão ou outros aplicáveis. Quando aplicável, podem apresentar reclamação à autoridade de proteção de dados competente.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="ko" id="lang-ko" lang="ko"><header><h1>MiniMondes - 개인정보 처리방침</h1><p class="subtitle">최종 업데이트: <span class="date-ko">2027-01-01</span> - 게시자: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) 어린이와 기기 내 저장</h2><p>MiniMondes는 VBoldStudio의 어린이용 게임입니다. MiniMondes 계정, 이름 또는 이메일 주소를 요구하지 않습니다. 언어 및 소리 설정, 완료한 레벨과 보상은 Android 설정에서 앱 데이터를 삭제하거나 다른 방법으로 제거할 때까지 기기에 저장됩니다.</p><h2>2) 구매 및 기프트 코드</h2><p>Google Play는 결제, 기프트 코드 및 환불을 관리합니다. 게임은 Google Play Billing을 통해 구매 또는 선물 권한을 확인하고 잠금 해제 및 구매 확인에 필요한 상품, 거래 상태, 구매 토큰 정보를 받습니다. 결제 카드 정보는 받지 않습니다. 동일한 Google Play 계정으로 보호자 → 구매 복원에서 구매를 복원할 수 있습니다.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보 처리방침</a></p></section><section><h2>3) 광고 및 분석</h2><p>광고나 이용자 분석 서비스는 없습니다. Google Play는 자체 개인정보 처리방침에 따라 기술 및 거래 데이터를 처리할 수 있습니다.</p><h2>4) 권리 및 문의</h2><p>부모 또는 법정대리인은 열람, 정정, 삭제 및 기타 적용되는 권리를 행사하기 위해 VBoldStudio에 연락할 수 있습니다. 해당하는 경우 관할 개인정보 보호 기관에 민원을 제기할 수도 있습니다.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="ja" id="lang-ja" lang="ja"><header><h1>MiniMondes - プライバシーポリシー</h1><p class="subtitle">最終更新日: <span class="date-ja">2027-01-01</span> - パブリッシャー: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) お子さまと端末内の保存</h2><p>MiniMondesはVBoldStudioの子ども向けゲームです。MiniMondesのアカウント、氏名、メールアドレスは求めません。言語と音声の設定、クリアしたレベル、報酬はAndroidの設定でアプリデータを消去するか、他の方法で削除するまで端末に保存されます。</p><h2>2) 購入とギフトコード</h2><p>Google Playが支払い、ギフトコード、返金を管理します。ゲームはGoogle Play Billingを通して購入または贈与された利用権を確認し、コンテンツの解除と購入確認に必要な商品情報、取引状態、購入トークンを受け取ります。決済カード情報は受け取りません。同じGoogle Playアカウントで保護者 → 購入の復元から購入を復元できます。</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleプライバシーポリシー</a></p></section><section><h2>3) 広告と分析</h2><p>広告や利用者分析サービスはありません。Google Playは独自のプライバシーポリシーに従い技術データや取引データを処理する場合があります。</p><h2>4) 権利とお問い合わせ</h2><p>保護者または法定代理人は、アクセス、訂正、削除等の適用される権利を行使するためVBoldStudioに連絡できます。該当する場合、所管のデータ保護機関に苦情を申し立てることもできます。</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+<section class="lang-section" data-lang="id" id="lang-id" lang="id"><header><h1>MiniMondes - Kebijakan privasi</h1><p class="subtitle">Pembaruan terakhir: <span class="date-id">2027-01-01</span> - Penerbit: <strong>VBoldStudio</strong></p></header><div class="grid"><section><h2>1) Anak dan penyimpanan lokal</h2><p>MiniMondes adalah game anak oleh VBoldStudio. Game tidak meminta akun MiniMondes, nama, atau email. Pengaturan bahasa dan suara, level selesai, dan hadiah disimpan di perangkat hingga data dihapus melalui pengaturan Android atau dengan cara lain.</p><h2>2) Pembelian dan kode hadiah</h2><p>Google Play mengelola pembayaran, kode hadiah, dan pengembalian dana. Melalui Google Play Billing, game memeriksa hak pembelian atau hadiah dan menerima data produk, status transaksi, dan token pembelian yang diperlukan untuk membuka konten dan mengonfirmasi pembelian. Game tidak menerima data kartu pembayaran. Pulihkan pembelian melalui Orang tua → Pulihkan pembelian dengan akun Google Play yang sama.</p><p><a class="mail" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privasi Google</a></p></section><section><h2>3) Iklan dan analitik</h2><p>Game tidak berisi iklan atau layanan analitik audiens. Google Play dapat memproses data teknis dan transaksi sesuai kebijakannya sendiri.</p><h2>4) Hak dan kontak</h2><p>Orang tua atau wali dapat menghubungi VBoldStudio untuk menggunakan hak akses, koreksi, penghapusan, atau hak lain yang berlaku. Jika berlaku, mereka dapat mengajukan pengaduan kepada otoritas perlindungan data yang berwenang.</p><p><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></p></section></div></section>
+</section></div>
+<div class="container"><footer class="footer">
+      <div>© <span id="year">—</span> <strong>Vboldstudio</strong></div>
+      <div><span id="footerContact">Contact: </span><a class="mail" href="mailto:help.vboldstudio@gmail.com">help.vboldstudio@gmail.com</a></div>
+    </footer>
+    </div>
+  </main>
+
+  <script>
+(()=>{"use strict";
+const meta={"en":["Privacy policy","Language","VBoldStudio home","Page visuals","Contact","Last updated","Publisher","Open"],"fr":["Politique de confidentialité","Choix de langue","Accueil VBoldStudio","Visuels de la page","Contact","Dernière mise à jour","Éditeur","Ouvrir"],"de":["Datenschutzerklärung","Sprache","VBoldStudio Startseite","Spielbilder","Kontakt","Letzte Aktualisierung","Herausgeber","Öffnen"],"es":["Política de privacidad","Idioma","Inicio de VBoldStudio","Imágenes del juego","Contacto","Última actualización","Editor","Abrir"],"it":["Informativa sulla privacy","Lingua","Pagina iniziale VBoldStudio","Immagini di gioco","Contatto","Ultimo aggiornamento","Editore","Apri"],"pt-PT":["Política de privacidade","Idioma","Página inicial da VBoldStudio","Imagens do jogo","Contacto","Última atualização","Editor","Abrir"],"pt-BR":["Política de privacidade","Idioma","Página inicial da VBoldStudio","Imagens do jogo","Contato","Última atualização","Editora","Abrir"],"ko":["개인정보 처리방침","언어","VBoldStudio 홈페이지","게임 이미지","문의","최종 업데이트","게시자","열기"],"ja":["プライバシーポリシー","言語","VBoldStudio ホーム","ゲーム画像","お問い合わせ","最終更新日","パブリッシャー","開く"],"id":["Kebijakan privasi","Bahasa","Beranda VBoldStudio","Tampilan game","Kontak","Pembaruan terakhir","Penerbit","Buka"]};
+const legacy="minimondes_privacy_lang";
+const normalize=(v)=>{if(!v)return null;const t=String(v).toLowerCase().replace(/_/g,'-');if(t==='ptbr'||t.startsWith('pt-br'))return 'pt-BR';if(t.startsWith('pt'))return 'pt-PT';const s=t.split('-')[0];return Object.prototype.hasOwnProperty.call(meta,s)?s:null;};
+const get=k=>{try{return localStorage.getItem(k)}catch(_){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(_){}};
+const chips=[...document.querySelectorAll('#langChips button[data-lang]')];
+const sections=[...document.querySelectorAll('.lang-section')];
+function anchorLang(){const id=location.hash.slice(1);return normalize(document.getElementById(id)?.closest('.lang-section')?.dataset.lang)}
+function setLang(lang,remember=false){lang=normalize(lang)||'en';const m=meta[lang];document.documentElement.lang=lang;sections.forEach(s=>s.classList.toggle('active',s.dataset.lang===lang));chips.forEach(b=>{const on=b.dataset.lang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});document.getElementById('langChips').setAttribute('aria-label',m[1]);document.querySelectorAll('.nav-left a').forEach(a=>a.setAttribute('aria-label',m[2]));document.querySelectorAll('.shots-title').forEach(e=>e.textContent=m[3]);const contact=document.getElementById('footerContact');if(contact)contact.textContent=m[4]+': ';document.title='MiniMondes — '+m[0];if(remember){put('vboldstudio_lang',lang);put(legacy,lang)}}
+const initial=anchorLang()||normalize(new URLSearchParams(location.search).get('lang'))||normalize(get('vboldstudio_lang'))||normalize(get(legacy))||normalize(navigator.language)||'en';setLang(initial);
+chips.forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang,true);if(location.hash){const target=document.querySelector('section.lang-section.active[id]');if(target){history.replaceState(null,'',location.pathname+location.search+'#'+target.id);target.scrollIntoView({block:'start'})}}}));
+window.addEventListener('hashchange',()=>{const v=anchorLang();if(v)setLang(v)});
+const date='2027-01-01';document.querySelectorAll('[class^=date-]').forEach(e=>e.textContent=e.classList.contains('date-fr')?'01/01/2027':date);const year=document.getElementById('year');if(year)year.textContent=String(new Date().getFullYear());
+})();
+</script>
+</body>
+              </html>
